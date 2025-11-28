@@ -26,8 +26,8 @@ conda activate wechat-shop-env
 python -m playwright install chromium
 
 # 运行爬虫
-python src/crawler.py
-python src/parser.py
+python -m src.crawler
+python -m src.parser
 ```
 
 **输出**：`data/processed/knowledge_base.jsonl` 包含 RAG 就绪的 Markdown 内容。

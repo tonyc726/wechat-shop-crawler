@@ -26,8 +26,8 @@ conda activate wechat-shop-env
 python -m playwright install chromium
 
 # Run the crawler
-python src/crawler.py
-python src/parser.py
+python -m src.crawler
+python -m src.parser
 ```
 
 **Output**: `data/processed/knowledge_base.jsonl` with RAG-ready Markdown content.
