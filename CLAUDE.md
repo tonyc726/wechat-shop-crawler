@@ -31,6 +31,18 @@ tasks/url_list.json  ▶  data/raw/docs.jsonl  ▶  data/processed/knowledge_bas
 2. **Crawl** (src/crawler.py) - Fetch raw HTML from all discovered URLs using Playwright
 3. **Parse** (src/parser.py) - Clean HTML, convert to Markdown, preserve tables/code blocks
 
+**✅ Key Features**
+
+1. **Content-Hash Based Naming**
+   - Phase 2: `{content-hash}.html.json` (e.g., `a1b2c3d4.html.json`)
+   - Phase 3: `{content-hash}.html.md` (e.g., `a1b2c3d4.html.md`)
+   - ✅ **文件名完全一致**，基于相同content-hash，便于追踪和关联
+
+2. **RAG-Optimized Markdown Format**
+   - ✅ **URL引用**: 每个文档在标题下显示完整URL原文链接
+   - ✅ **面包屑导航**: 提供层级路径上下文
+   - ✅ **清晰分隔符**: 使用 `---` 分隔元数据与正文
+
 ### Core Modules
 
 | Module | Purpose | Status |
@@ -150,33 +162,39 @@ cat tasks/url_list.json | jq -r '.[].url' | sort | uniq -d | wc -l
 }
 ```
 
-### Phase 2 Output (data/raw/docs.jsonl)
+### Phase 2 Output (独立文件: data/raw/docs/)
+- **文件名格式**: `{content-hash}.html.json`
+- **索引文件**: `data/raw/index.json`
+
+**独立文件内容**:
 ```json
 {
   "url": "...",
   "title": "...",
   "breadcrumbs": [...],
   "raw_html": "<div>...</div>",
+  "content_hash": "a1b2c3d4e5f67890",  // ✅ Content-Hash（文件名）
   "timestamp": "2025-11-28T...Z"
 }
 ```
 
-### Phase 3 Output (data/processed/knowledge_base.jsonl) - FINAL
-```json
-{
-  "id": "uuid-v4",
-  "url": "...",
-  "doc_title": "...",
-  "breadcrumbs_text": "层级1 > 层级2 > 层级3",
-  "content_md": "# 标题\n\nMarkdown content...",
-  "metadata": {
-    "version": "1.0",
-    "timestamp": "...",
-    "source": "wechat_docs",
-    "content_length": 1234,
-    "is_api_doc": true
-  }
-}
+### Phase 3 Output (独立文件: data/processed/docs/)
+- **文件名格式**: `{content-hash}.html.md`（✅ 与Phase 2保持一致）
+- **索引文件**: `data/processed/index.json`
+
+**独立文件内容**:
+```markdown
+# {content-hash}.html.md
+
+# 文档标题
+
+> https://developers.weixin.qq.com/doc/store/shop/API/subsidy/invoicing/api_upload_invoice_file.html
+
+**文档路径**: 层级1 > 层级2 > 层级3
+
+---
+
+Markdown content...
 ```
 
 ---

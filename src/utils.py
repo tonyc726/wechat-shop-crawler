@@ -21,8 +21,18 @@ logger.add(
 
 
 def ensure_dir(file_path: str) -> None:
-    """确保文件所在目录存在"""
-    Path(file_path).parent.mkdir(parents=True, exist_ok=True)
+    """确保目录存在
+    支持文件路径和目录路径两种方式
+    """
+    path = Path(file_path)
+    # 如果路径以常见的扩展名结尾，认为是文件路径
+    # 否则认为是目录路径
+    if path.suffix:
+        # 文件路径：创建父目录
+        path.parent.mkdir(parents=True, exist_ok=True)
+    else:
+        # 目录路径：直接创建目录
+        path.mkdir(parents=True, exist_ok=True)
 
 
 def save_json(data: Any, file_path: str) -> None:

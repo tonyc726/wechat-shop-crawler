@@ -152,9 +152,11 @@ class DocumentParser:
 
     def _update_index(self, doc_id: str, raw_doc: Dict, processed_data: Dict):
         """更新处理后索引"""
+        # ✅ 使用Content-Hash作为文件名，与crawler保持一致
+        content_hash = raw_doc.get("content_hash", doc_id)
         doc_entry = {
             "id": doc_id,
-            "filename": f"{doc_id}.html.md",
+            "filename": f"{content_hash}.html.md",
             "raw_doc_id": raw_doc.get("id", ""),
             "url": raw_doc["url"],
             "title": raw_doc["title"],
@@ -162,7 +164,7 @@ class DocumentParser:
             "breadcrumbs_text": processed_data["breadcrumbs_text"],
             "depth": raw_doc["depth"],
             "content_length": len(processed_data["content_md"]),
-            "content_hash": raw_doc.get("content_hash", ""),
+            "content_hash": content_hash,
             "last_processed": datetime.now().isoformat(),
         }
 
@@ -205,9 +207,13 @@ class DocumentParser:
 
             # 构建增强的文档内容（包含上下文）
             enhanced_content = f"# {raw_doc['title']}\n\n"
+            enhanced_content += f"> {raw_doc['url']}\n\n"  # ✅ 添加原文URL引用
             enhanced_content += f"**文档路径**: {breadcrumbs_text}\n\n"
             enhanced_content += "---\n\n"
             enhanced_content += markdown
+
+            # ✅ 使用Content-Hash作为文件名，与crawler保持一致
+            content_hash = raw_doc.get("content_hash", doc_id)
 
             # 组装最终数据
             processed_data = {
@@ -221,12 +227,13 @@ class DocumentParser:
                     "timestamp": datetime.now().isoformat(),
                     "source": "wechat_docs",
                     "content_length": len(enhanced_content),
-                    "is_api_doc": "API" in raw_doc["title"] or "接口" in raw_doc["title"]
+                    "is_api_doc": "API" in raw_doc["title"] or "接口" in raw_doc["title"],
+                    "content_hash": content_hash  # ✅ 保存content-hash到metadata
                 }
             }
 
-            # 保存独立Markdown文件
-            markdown_file = os.path.join(self.processed_docs_dir, f"{doc_id}.html.md")
+            # 保存独立Markdown文件（使用Content-Hash作为文件名）
+            markdown_file = os.path.join(self.processed_docs_dir, f"{content_hash}.html.md")
             with open(markdown_file, 'w', encoding='utf-8') as f:
                 f.write(enhanced_content)
 
