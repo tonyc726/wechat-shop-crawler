@@ -33,12 +33,26 @@ MAX_RETRIES = 3                          # 最大重试次数
 
 # 文件路径配置
 PATHS = {
+    # 基础路径
+    "data_dir": "data",
+    "tasks_dir": "tasks",
+    "log_dir": "data/logs",
+
+    # 阶段一：Discovery 输出
     "url_list": "tasks/url_list.json",
-    "raw_data": "data/raw/docs.jsonl",
-    "processed_data": "data/processed/knowledge_base.jsonl",
-    "final_chunks": "data/processed/final_chunks.jsonl",
+
+    # 阶段二：Crawl 输出
+    "raw_docs_dir": "data/raw/docs",              # 📁 独立HTML文档目录
+    "raw_index": "data/raw/index.json",           # 📋 原始数据索引
+    "failed_urls": "data/raw/failed_urls.json",   # ⚠️ 失败URL列表
+
+    # 阶段三：Parse 输出
+    "processed_docs_dir": "data/processed/docs",  # 📁 独立Markdown文档目录
+    "processed_index": "data/processed/index.json", # 📋 处理后数据索引
+    "knowledge_base": "data/processed/knowledge_base.jsonl",  # 📦 最终知识库文件
+
+    # 其他
     "log_file": "data/logs/crawler.log",
-    "failed_urls": "tasks/failed_urls.json",
 }
 
 # User-Agent 池（用于轮换，防反爬）

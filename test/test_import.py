@@ -25,7 +25,7 @@ def test_local_modules():
     """测试本地模块导入"""
     try:
         from src.config import START_URL, SELECTORS, PATHS
-        from src.utils import logger, save_json, load_json, append_jsonl
+        from src.utils import logger, save_json, load_json, ensure_dir
         print("✅ 所有本地模块导入成功")
         return True
     except ImportError as e:

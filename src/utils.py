@@ -41,33 +41,3 @@ def load_json(file_path: str) -> Any:
 
     with open(file_path, 'r', encoding='utf-8') as f:
         return json.load(f)
-
-
-def append_jsonl(data: Dict, file_path: str) -> None:
-    """追加一行到 JSONL 文件"""
-    ensure_dir(file_path)
-    with open(file_path, 'a', encoding='utf-8') as f:
-        f.write(json.dumps(data, ensure_ascii=False) + '\n')
-
-
-def read_jsonl(file_path: str) -> List[Dict]:
-    """读取 JSONL 文件"""
-    data = []
-    if not Path(file_path).exists():
-        logger.warning(f"⚠️  文件不存在: {file_path}")
-        return data
-
-    with open(file_path, 'r', encoding='utf-8') as f:
-        for line in f:
-            if line.strip():  # 跳过空行
-                data.append(json.loads(line))
-    return data
-
-
-def count_jsonl_lines(file_path: str) -> int:
-    """统计 JSONL 文件行数"""
-    if not Path(file_path).exists():
-        return 0
-
-    with open(file_path, 'r', encoding='utf-8') as f:
-        return sum(1 for line in f if line.strip())
