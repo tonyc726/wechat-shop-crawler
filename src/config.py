@@ -11,7 +11,7 @@ BASE_URL = "https://developers.weixin.qq.com"
 SELECTORS = {
     # 基础选择器
     "sidebar": "aside.sidebar",                     # 左侧目录容器
-    "doc_content": ".doc-content",                  # 正文容器
+    "doc_content": ".content.custom",               # 正文容器（实际页面结构）
 
     # 递归遍历选择器（用于 discovery.py）
     "menu_group": ".NavigationLevel > ul > li",     # 顶层菜单组（所有 li 元素）

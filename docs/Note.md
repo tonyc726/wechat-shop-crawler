@@ -4,20 +4,6 @@
 
 ---
 
-## 🧠 项目本质
-
-微信小店官方文档是 SPA 单页应用，靠 JavaScript 动态渲染。传统爬虫（如 `requests`）抓不到内容，只能拿到一堆 `<div id="root"></div>` 的空壳。
-
-**破局方案**：用 Playwright 模拟真实浏览器，等 DOM 渲染完成再下手。输出高质量 Markdown，直接喂给 LLM RAG 系统。
-
-**关键指标**：
-
-- ✅ 100% 覆盖左侧目录树所有节点
-- ✅ 保留完整面包屑路径（Breadcrumbs），增强语义检索
-- ✅ 精准处理表格、代码块等复杂结构
-
----
-
 ## 🐍 环境初始化：Conda 三板斧
 
 ### 第一板斧：创建隔离环境
@@ -92,7 +78,7 @@ conda env create -f environment.yml
 ```json
 {
   "id": "uuid_v4",
-  "url": "https://developers.weixin.qq.com/doc/store/...",
+  "url": "https://developers.weixin.qq.com/doc/store/shop/...",
   "doc_title": "获取调用凭证",
   "breadcrumbs": "API 列表 > 基础能力 > 获取调用凭证",
   "content_markdown": "# 获取调用凭证\n\n## 接口说明...",

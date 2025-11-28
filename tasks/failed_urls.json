@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Food_small_store_food_sales_record_certificate.html",
+    "title": "《食品小经营店（食品销售）备案证》",
+    "error": "Page.goto: net::ERR_TOO_MANY_REDIRECTS at https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Food_small_store_food_sales_record_certificate.html\nCall log:\n  - navigating to \"https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Food_small_store_food_sales_record_certificate.html\", waiting until \"load\"\n"
+  },
+  {
+    "url": "https://store.weixin.qq.com/chengzhang/rule/shop/home/1",
+    "title": "运营规则变更日志",
+    "error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".content.custom\") to be visible\n"
+  }
+]

@@ -78,7 +78,7 @@ python test/test_import.py
 
 ```bash
 # Extract URL list from documentation sidebar
-python run_discovery.py
+python -m src.discovery
 
 # Verify results
 cat tasks/url_list.json | jq 'length'  # Should show 471 documents
@@ -282,7 +282,6 @@ wechat-shop-crawler/
 │   ├── DevelopmentPlan.md        # Project roadmap
 │   └── Note.md                   # Additional notes
 │
-├── run_discovery.py              # Convenience script for Phase 1
 ├── environment.yml               # Conda environment
 └── requirements.txt              # Python dependencies
 ```
