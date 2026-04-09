@@ -1,57 +1,26 @@
 {
   "version": "1.0",
   "total_docs": 471,
-  "created_at": "2025-11-28T23:29:51.609212",
+  "created_at": "2025-12-21T18:59:16.556409",
   "base_url": "https://developers.weixin.qq.com",
   "incremental_mode": true,
   "updated_docs": 0,
   "skipped_docs": 469,
   "docs": [
     {
-      "id": "_doc_store_shop_",
-      "file_path": "data/raw/docs/311dce6e54ccee8e.html.json",
-      "filename": "311dce6e54ccee8e.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/",
-      "title": "微信小店介绍",
-      "breadcrumbs": [
-        "微信小店介绍"
-      ],
-      "depth": 1,
-      "content_length": 177645,
-      "content_hash": "311dce6e54ccee8e",
-      "last_updated": "2025-11-28T23:29:51.869067",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_dev_before_third_party_platforms",
-      "file_path": "data/raw/docs/8c404ba1094a7015.html.json",
-      "filename": "8c404ba1094a7015.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/third_party_platforms.html",
-      "title": "第三方服务商调用模式介绍",
+      "id": "_doc_store_shop_dev_before_message_push",
+      "file_path": "data/raw/docs/591e66ecac7aa07a.html.json",
+      "filename": "591e66ecac7aa07a.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/message_push.html",
+      "title": "消息通知（回调）说明",
       "breadcrumbs": [
         "开发须知",
-        "第三方服务商调用模式介绍"
+        "消息通知（回调）说明"
       ],
       "depth": 2,
-      "content_length": 179710,
-      "content_hash": "8c404ba1094a7015",
-      "last_updated": "2025-11-28T23:29:51.880402",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_dev_before_UnionID",
-      "file_path": "data/raw/docs/6d80dbf935fc5388.html.json",
-      "filename": "6d80dbf935fc5388.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/UnionID.html",
-      "title": "UnionID 机制说明",
-      "breadcrumbs": [
-        "开发须知",
-        "UnionID 机制说明"
-      ],
-      "depth": 2,
-      "content_length": 178516,
-      "content_hash": "6d80dbf935fc5388",
-      "last_updated": "2025-11-28T23:29:51.895189",
+      "content_length": 190603,
+      "content_hash": "591e66ecac7aa07a",
+      "last_updated": "2025-12-21T18:59:18.022760",
       "is_updated": false
     },
     {
@@ -67,55 +36,54 @@
       "depth": 2,
       "content_length": 180890,
       "content_hash": "9dc37187672ad1b4",
-      "last_updated": "2025-11-28T23:29:51.907777",
+      "last_updated": "2025-12-21T18:59:18.024230",
       "is_updated": false
     },
     {
-      "id": "_doc_store_shop_dev_before_message_push",
-      "file_path": "data/raw/docs/591e66ecac7aa07a.html.json",
-      "filename": "591e66ecac7aa07a.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/message_push.html",
-      "title": "消息通知（回调）说明",
+      "id": "_doc_store_shop_dev_before_third_party_platforms",
+      "file_path": "data/raw/docs/8c404ba1094a7015.html.json",
+      "filename": "8c404ba1094a7015.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/third_party_platforms.html",
+      "title": "第三方服务商调用模式介绍",
       "breadcrumbs": [
         "开发须知",
-        "消息通知（回调）说明"
+        "第三方服务商调用模式介绍"
       ],
       "depth": 2,
-      "content_length": 190603,
-      "content_hash": "591e66ecac7aa07a",
-      "last_updated": "2025-11-28T23:29:51.919991",
+      "content_length": 179710,
+      "content_hash": "8c404ba1094a7015",
+      "last_updated": "2025-12-21T18:59:18.025960",
       "is_updated": false
     },
     {
-      "id": "_doc_store_shop_dev_before_ipbaimingdan",
-      "file_path": "data/raw/docs/b100f749bc54fa82.html.json",
-      "filename": "b100f749bc54fa82.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/ipbaimingdan.html",
-      "title": "IP 白名单设置",
+      "id": "_doc_store_shop_",
+      "file_path": "data/raw/docs/311dce6e54ccee8e.html.json",
+      "filename": "311dce6e54ccee8e.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/",
+      "title": "微信小店介绍",
       "breadcrumbs": [
-        "开发须知",
-        "IP 白名单设置"
+        "微信小店介绍"
       ],
-      "depth": 2,
-      "content_length": 178568,
-      "content_hash": "b100f749bc54fa82",
-      "last_updated": "2025-11-28T23:29:51.934371",
+      "depth": 1,
+      "content_length": 177645,
+      "content_hash": "311dce6e54ccee8e",
+      "last_updated": "2025-12-21T18:59:18.027354",
       "is_updated": false
     },
     {
-      "id": "_doc_store_shop_dev_before_commErrCode",
-      "file_path": "data/raw/docs/1cac0775499bcb9c.html.json",
-      "filename": "1cac0775499bcb9c.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/commErrCode.html",
-      "title": "公共错误码",
+      "id": "_doc_store_shop_dev_before_UnionID",
+      "file_path": "data/raw/docs/6d80dbf935fc5388.html.json",
+      "filename": "6d80dbf935fc5388.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/UnionID.html",
+      "title": "UnionID 机制说明",
       "breadcrumbs": [
         "开发须知",
-        "公共错误码"
+        "UnionID 机制说明"
       ],
       "depth": 2,
-      "content_length": 180520,
-      "content_hash": "1cac0775499bcb9c",
-      "last_updated": "2025-11-28T23:29:51.945354",
+      "content_length": 178516,
+      "content_hash": "6d80dbf935fc5388",
+      "last_updated": "2025-12-21T18:59:18.028522",
       "is_updated": false
     },
     {
@@ -131,24 +99,7 @@
       "depth": 2,
       "content_length": 177899,
       "content_hash": "3d2423fa91a36184",
-      "last_updated": "2025-11-28T23:29:51.958433",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_product_products_product_status",
-      "file_path": "data/raw/docs/8592eec4234e94d8.html.json",
-      "filename": "8592eec4234e94d8.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/product/products/product_status.html",
-      "title": "商品状态流转",
-      "breadcrumbs": [
-        "开发指南",
-        "商品管理",
-        "商品状态流转"
-      ],
-      "depth": 3,
-      "content_length": 183708,
-      "content_hash": "8592eec4234e94d8",
-      "last_updated": "2025-11-28T23:29:51.972284",
+      "last_updated": "2025-12-21T18:59:18.081911",
       "is_updated": false
     },
     {
@@ -165,7 +116,56 @@
       "depth": 3,
       "content_length": 178855,
       "content_hash": "fe39dafd91a72083",
-      "last_updated": "2025-11-28T23:29:51.983756",
+      "last_updated": "2025-12-21T18:59:18.094706",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_dev_before_ipbaimingdan",
+      "file_path": "data/raw/docs/b100f749bc54fa82.html.json",
+      "filename": "b100f749bc54fa82.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/ipbaimingdan.html",
+      "title": "IP 白名单设置",
+      "breadcrumbs": [
+        "开发须知",
+        "IP 白名单设置"
+      ],
+      "depth": 2,
+      "content_length": 178568,
+      "content_hash": "b100f749bc54fa82",
+      "last_updated": "2025-12-21T18:59:18.108826",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_dev_before_commErrCode",
+      "file_path": "data/raw/docs/1cac0775499bcb9c.html.json",
+      "filename": "1cac0775499bcb9c.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/dev_before/commErrCode.html",
+      "title": "公共错误码",
+      "breadcrumbs": [
+        "开发须知",
+        "公共错误码"
+      ],
+      "depth": 2,
+      "content_length": 180520,
+      "content_hash": "1cac0775499bcb9c",
+      "last_updated": "2025-12-21T18:59:18.123030",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_product_products_product_status",
+      "file_path": "data/raw/docs/8592eec4234e94d8.html.json",
+      "filename": "8592eec4234e94d8.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/product/products/product_status.html",
+      "title": "商品状态流转",
+      "breadcrumbs": [
+        "开发指南",
+        "商品管理",
+        "商品状态流转"
+      ],
+      "depth": 3,
+      "content_length": 183708,
+      "content_hash": "8592eec4234e94d8",
+      "last_updated": "2025-12-21T18:59:18.133837",
       "is_updated": false
     },
     {
@@ -182,7 +182,7 @@
       "depth": 3,
       "content_length": 180484,
       "content_hash": "e97bcdf588d0d95a",
-      "last_updated": "2025-11-28T23:29:51.998689",
+      "last_updated": "2025-12-21T18:59:18.146979",
       "is_updated": false
     },
     {
@@ -199,7 +199,7 @@
       "depth": 3,
       "content_length": 178549,
       "content_hash": "c2d9480671a98b53",
-      "last_updated": "2025-11-28T23:29:52.011845",
+      "last_updated": "2025-12-21T18:59:18.159256",
       "is_updated": false
     },
     {
@@ -216,7 +216,7 @@
       "depth": 3,
       "content_length": 187517,
       "content_hash": "a81bfdc0fadde461",
-      "last_updated": "2025-11-28T23:29:52.024086",
+      "last_updated": "2025-12-21T18:59:18.171991",
       "is_updated": false
     },
     {
@@ -233,7 +233,7 @@
       "depth": 3,
       "content_length": 178635,
       "content_hash": "f71b697758bc81ac",
-      "last_updated": "2025-11-28T23:29:52.036241",
+      "last_updated": "2025-12-21T18:59:18.185362",
       "is_updated": false
     },
     {
@@ -250,7 +250,7 @@
       "depth": 3,
       "content_length": 187505,
       "content_hash": "95ddc57447c2b5cf",
-      "last_updated": "2025-11-28T23:29:52.050259",
+      "last_updated": "2025-12-21T18:59:18.196891",
       "is_updated": false
     },
     {
@@ -268,7 +268,7 @@
       "depth": 4,
       "content_length": 178493,
       "content_hash": "1ef67d88fd8e9fda",
-      "last_updated": "2025-11-28T23:29:52.061716",
+      "last_updated": "2025-12-21T18:59:18.210226",
       "is_updated": false
     },
     {
@@ -286,7 +286,7 @@
       "depth": 4,
       "content_length": 179228,
       "content_hash": "2237f88a45885921",
-      "last_updated": "2025-11-28T23:29:52.076709",
+      "last_updated": "2025-12-21T18:59:18.223631",
       "is_updated": false
     },
     {
@@ -305,7 +305,7 @@
       "depth": 5,
       "content_length": 179404,
       "content_hash": "c6a247578be82ff3",
-      "last_updated": "2025-11-28T23:29:52.090655",
+      "last_updated": "2025-12-21T18:59:18.235060",
       "is_updated": false
     },
     {
@@ -324,7 +324,7 @@
       "depth": 5,
       "content_length": 181945,
       "content_hash": "1533ad41760149f6",
-      "last_updated": "2025-11-28T23:29:52.102358",
+      "last_updated": "2025-12-21T18:59:18.247687",
       "is_updated": false
     },
     {
@@ -343,7 +343,7 @@
       "depth": 5,
       "content_length": 181867,
       "content_hash": "a89dbad7eb3a967f",
-      "last_updated": "2025-11-28T23:29:52.115618",
+      "last_updated": "2025-12-21T18:59:18.260489",
       "is_updated": false
     },
     {
@@ -362,7 +362,7 @@
       "depth": 5,
       "content_length": 191025,
       "content_hash": "83d15330ddebed47",
-      "last_updated": "2025-11-28T23:29:52.129302",
+      "last_updated": "2025-12-21T18:59:18.272574",
       "is_updated": false
     },
     {
@@ -381,7 +381,7 @@
       "depth": 5,
       "content_length": 228090,
       "content_hash": "98e576e9dac3e8f6",
-      "last_updated": "2025-11-28T23:29:52.140252",
+      "last_updated": "2025-12-21T18:59:18.285909",
       "is_updated": false
     },
     {
@@ -398,7 +398,7 @@
       "depth": 3,
       "content_length": 179040,
       "content_hash": "71019aef7eb21234",
-      "last_updated": "2025-11-28T23:29:52.159979",
+      "last_updated": "2025-12-21T18:59:18.298065",
       "is_updated": false
     },
     {
@@ -415,7 +415,7 @@
       "depth": 3,
       "content_length": 177997,
       "content_hash": "b3cd1bd221bc22d1",
-      "last_updated": "2025-11-28T23:29:52.172912",
+      "last_updated": "2025-12-21T18:59:18.310668",
       "is_updated": false
     },
     {
@@ -432,7 +432,7 @@
       "depth": 3,
       "content_length": 178204,
       "content_hash": "4431f629a400cef5",
-      "last_updated": "2025-11-28T23:29:52.185492",
+      "last_updated": "2025-12-21T18:59:18.324072",
       "is_updated": false
     },
     {
@@ -449,7 +449,7 @@
       "depth": 3,
       "content_length": 187306,
       "content_hash": "ed4d6e6f262fd686",
-      "last_updated": "2025-11-28T23:29:52.197730",
+      "last_updated": "2025-12-21T18:59:18.336275",
       "is_updated": false
     },
     {
@@ -466,7 +466,7 @@
       "depth": 3,
       "content_length": 183038,
       "content_hash": "152e0e63bcd7b17d",
-      "last_updated": "2025-11-28T23:29:52.210528",
+      "last_updated": "2025-12-21T18:59:18.348740",
       "is_updated": false
     },
     {
@@ -483,7 +483,7 @@
       "depth": 3,
       "content_length": 179630,
       "content_hash": "afbfc45b077cf2a5",
-      "last_updated": "2025-11-28T23:29:52.224250",
+      "last_updated": "2025-12-21T18:59:18.361945",
       "is_updated": false
     },
     {
@@ -500,25 +500,7 @@
       "depth": 3,
       "content_length": 181469,
       "content_hash": "5f4001386d85da13",
-      "last_updated": "2025-11-28T23:29:52.238004",
-      "is_updated": false
-    },
-    {
-      "id": "_miniprogram_dev_component_store_product",
-      "file_path": "data/raw/docs/0f75a8bd7851097a.html.json",
-      "filename": "0f75a8bd7851097a.html.json",
-      "url": "https://developers.weixin.qq.com/miniprogram/dev/component/store-product.html",
-      "title": "商品卡组件",
-      "breadcrumbs": [
-        "连接小店",
-        "小程序连接小店",
-        "小程序组件&API",
-        "商品卡组件"
-      ],
-      "depth": 4,
-      "content_length": 88525,
-      "content_hash": "0f75a8bd7851097a",
-      "last_updated": "2025-11-28T23:29:52.249274",
+      "last_updated": "2025-12-21T18:59:18.373598",
       "is_updated": false
     },
     {
@@ -536,7 +518,25 @@
       "depth": 4,
       "content_length": 74920,
       "content_hash": "6fa66fcb2842fece",
-      "last_updated": "2025-11-28T23:29:52.262133",
+      "last_updated": "2025-12-21T18:59:18.392135",
+      "is_updated": false
+    },
+    {
+      "id": "_miniprogram_dev_component_store_product",
+      "file_path": "data/raw/docs/0f75a8bd7851097a.html.json",
+      "filename": "0f75a8bd7851097a.html.json",
+      "url": "https://developers.weixin.qq.com/miniprogram/dev/component/store-product.html",
+      "title": "商品卡组件",
+      "breadcrumbs": [
+        "连接小店",
+        "小程序连接小店",
+        "小程序组件&API",
+        "商品卡组件"
+      ],
+      "depth": 4,
+      "content_length": 88525,
+      "content_hash": "0f75a8bd7851097a",
+      "last_updated": "2025-12-21T18:59:18.404724",
       "is_updated": false
     },
     {
@@ -554,7 +554,7 @@
       "depth": 4,
       "content_length": 79283,
       "content_hash": "1d3a4f51f64ca119",
-      "last_updated": "2025-11-28T23:29:52.274721",
+      "last_updated": "2025-12-21T18:59:18.417302",
       "is_updated": false
     },
     {
@@ -572,7 +572,7 @@
       "depth": 4,
       "content_length": 84009,
       "content_hash": "dc5b3414b2a5e3f8",
-      "last_updated": "2025-11-28T23:29:52.288324",
+      "last_updated": "2025-12-21T18:59:18.431104",
       "is_updated": false
     },
     {
@@ -591,7 +591,7 @@
       "depth": 5,
       "content_length": 95659,
       "content_hash": "fc7c8322263de3ab",
-      "last_updated": "2025-11-28T23:29:52.300477",
+      "last_updated": "2025-12-21T18:59:18.443719",
       "is_updated": false
     },
     {
@@ -610,7 +610,7 @@
       "depth": 5,
       "content_length": 93100,
       "content_hash": "e7354633c3691675",
-      "last_updated": "2025-11-28T23:29:52.312525",
+      "last_updated": "2025-12-21T18:59:18.457011",
       "is_updated": false
     },
     {
@@ -629,7 +629,7 @@
       "depth": 5,
       "content_length": 94969,
       "content_hash": "9f96663f8b5e88ad",
-      "last_updated": "2025-11-28T23:29:52.326569",
+      "last_updated": "2025-12-21T18:59:18.469521",
       "is_updated": false
     },
     {
@@ -648,7 +648,7 @@
       "depth": 5,
       "content_length": 93280,
       "content_hash": "caa3b6c3176bdf8b",
-      "last_updated": "2025-11-28T23:29:52.338952",
+      "last_updated": "2025-12-21T18:59:18.486477",
       "is_updated": false
     },
     {
@@ -667,7 +667,7 @@
       "depth": 5,
       "content_length": 93130,
       "content_hash": "7683e1a31790300e",
-      "last_updated": "2025-11-28T23:29:52.352107",
+      "last_updated": "2025-12-21T18:59:18.499929",
       "is_updated": false
     },
     {
@@ -686,7 +686,7 @@
       "depth": 5,
       "content_length": 94736,
       "content_hash": "f69761f7b1daafc1",
-      "last_updated": "2025-11-28T23:29:52.364400",
+      "last_updated": "2025-12-21T18:59:18.511589",
       "is_updated": false
     },
     {
@@ -703,7 +703,7 @@
       "depth": 3,
       "content_length": 181337,
       "content_hash": "a9ca05229a8cf736",
-      "last_updated": "2025-11-28T23:29:52.376163",
+      "last_updated": "2025-12-21T18:59:18.525271",
       "is_updated": false
     },
     {
@@ -721,7 +721,7 @@
       "depth": 4,
       "content_length": 180985,
       "content_hash": "bd59724b073f168e",
-      "last_updated": "2025-11-28T23:29:52.389572",
+      "last_updated": "2025-12-21T18:59:18.538587",
       "is_updated": false
     },
     {
@@ -738,7 +738,7 @@
       "depth": 3,
       "content_length": 178191,
       "content_hash": "94b50b5ec5a7b164",
-      "last_updated": "2025-11-28T23:29:52.402493",
+      "last_updated": "2025-12-21T18:59:18.551377",
       "is_updated": false
     },
     {
@@ -756,7 +756,7 @@
       "depth": 4,
       "content_length": 100438,
       "content_hash": "8bceb79da6dd76e8",
-      "last_updated": "2025-11-28T23:29:52.416326",
+      "last_updated": "2025-12-21T18:59:18.563794",
       "is_updated": false
     },
     {
@@ -773,7 +773,7 @@
       "depth": 3,
       "content_length": 191770,
       "content_hash": "81b7bfa597d5a478",
-      "last_updated": "2025-11-28T23:29:52.428621",
+      "last_updated": "2025-12-21T18:59:18.577222",
       "is_updated": false
     },
     {
@@ -790,7 +790,7 @@
       "depth": 3,
       "content_length": 196076,
       "content_hash": "5c95c4e615aab567",
-      "last_updated": "2025-11-28T23:29:52.441482",
+      "last_updated": "2025-12-21T18:59:18.591355",
       "is_updated": false
     },
     {
@@ -807,24 +807,7 @@
       "depth": 3,
       "content_length": 195091,
       "content_hash": "3d990b215578b7da",
-      "last_updated": "2025-11-28T23:29:52.454124",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_API_apimgnt_api_clearquota",
-      "file_path": "data/raw/docs/500e1ec6589a2a40.html.json",
-      "filename": "500e1ec6589a2a40.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/API/apimgnt/api_clearquota.html",
-      "title": "重置API调用次数",
-      "breadcrumbs": [
-        "API 接口",
-        "通用",
-        "重置API调用次数"
-      ],
-      "depth": 3,
-      "content_length": 190814,
-      "content_hash": "500e1ec6589a2a40",
-      "last_updated": "2025-11-28T23:29:52.471582",
+      "last_updated": "2025-12-21T18:59:18.602847",
       "is_updated": false
     },
     {
@@ -841,7 +824,24 @@
       "depth": 3,
       "content_length": 191757,
       "content_hash": "6d98053a0c14bb02",
-      "last_updated": "2025-11-28T23:29:52.487669",
+      "last_updated": "2025-12-21T18:59:18.615344",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_API_apimgnt_api_clearquota",
+      "file_path": "data/raw/docs/500e1ec6589a2a40.html.json",
+      "filename": "500e1ec6589a2a40.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/API/apimgnt/api_clearquota.html",
+      "title": "重置API调用次数",
+      "breadcrumbs": [
+        "API 接口",
+        "通用",
+        "重置API调用次数"
+      ],
+      "depth": 3,
+      "content_length": 190814,
+      "content_hash": "500e1ec6589a2a40",
+      "last_updated": "2025-12-21T18:59:18.629165",
       "is_updated": false
     },
     {
@@ -858,7 +858,7 @@
       "depth": 3,
       "content_length": 189526,
       "content_hash": "522e16c52df3a45c",
-      "last_updated": "2025-11-28T23:29:52.498024",
+      "last_updated": "2025-12-21T18:59:18.642809",
       "is_updated": false
     },
     {
@@ -875,7 +875,7 @@
       "depth": 3,
       "content_length": 193231,
       "content_hash": "83423b3f546d8ea2",
-      "last_updated": "2025-11-28T23:29:52.512207",
+      "last_updated": "2025-12-21T18:59:18.655308",
       "is_updated": false
     },
     {
@@ -892,7 +892,7 @@
       "depth": 3,
       "content_length": 191305,
       "content_hash": "bda2728ac2fba31f",
-      "last_updated": "2025-11-28T23:29:52.524343",
+      "last_updated": "2025-12-21T18:59:18.667164",
       "is_updated": false
     },
     {
@@ -909,7 +909,7 @@
       "depth": 3,
       "content_length": 191230,
       "content_hash": "b5dffaeecd1866df",
-      "last_updated": "2025-11-28T23:29:52.536943",
+      "last_updated": "2025-12-21T18:59:18.680367",
       "is_updated": false
     },
     {
@@ -926,7 +926,7 @@
       "depth": 3,
       "content_length": 192868,
       "content_hash": "7700a137611a27b5",
-      "last_updated": "2025-11-28T23:29:52.553797",
+      "last_updated": "2025-12-21T18:59:18.697722",
       "is_updated": false
     },
     {
@@ -943,7 +943,7 @@
       "depth": 3,
       "content_length": 196356,
       "content_hash": "3e9f31fe5b27bc7f",
-      "last_updated": "2025-11-28T23:29:52.568419",
+      "last_updated": "2025-12-21T18:59:18.710255",
       "is_updated": false
     },
     {
@@ -960,7 +960,7 @@
       "depth": 3,
       "content_length": 189515,
       "content_hash": "79167324a694faf7",
-      "last_updated": "2025-11-28T23:29:52.579023",
+      "last_updated": "2025-12-21T18:59:18.722119",
       "is_updated": false
     },
     {
@@ -977,7 +977,7 @@
       "depth": 3,
       "content_length": 187919,
       "content_hash": "d972e44076b2a59f",
-      "last_updated": "2025-11-28T23:29:52.592638",
+      "last_updated": "2025-12-21T18:59:18.734778",
       "is_updated": false
     },
     {
@@ -994,7 +994,7 @@
       "depth": 3,
       "content_length": 190103,
       "content_hash": "5ffe8fb9ef4e95b9",
-      "last_updated": "2025-11-28T23:29:52.607230",
+      "last_updated": "2025-12-21T18:59:18.751078",
       "is_updated": false
     },
     {
@@ -1011,7 +1011,7 @@
       "depth": 3,
       "content_length": 188903,
       "content_hash": "bcbe343062bf77f4",
-      "last_updated": "2025-11-28T23:29:52.618557",
+      "last_updated": "2025-12-21T18:59:18.763643",
       "is_updated": false
     },
     {
@@ -1028,7 +1028,7 @@
       "depth": 3,
       "content_length": 189716,
       "content_hash": "474f481bf29a528e",
-      "last_updated": "2025-11-28T23:29:52.631872",
+      "last_updated": "2025-12-21T18:59:18.777045",
       "is_updated": false
     },
     {
@@ -1045,7 +1045,7 @@
       "depth": 3,
       "content_length": 188867,
       "content_hash": "203ce9796400ba06",
-      "last_updated": "2025-11-28T23:29:52.643621",
+      "last_updated": "2025-12-21T18:59:18.790368",
       "is_updated": false
     },
     {
@@ -1063,7 +1063,7 @@
       "depth": 4,
       "content_length": 190596,
       "content_hash": "de14d23077af5f93",
-      "last_updated": "2025-11-28T23:29:52.655922",
+      "last_updated": "2025-12-21T18:59:18.801665",
       "is_updated": false
     },
     {
@@ -1081,7 +1081,7 @@
       "depth": 4,
       "content_length": 188491,
       "content_hash": "47c631b08aea7326",
-      "last_updated": "2025-11-28T23:29:52.670614",
+      "last_updated": "2025-12-21T18:59:18.816618",
       "is_updated": false
     },
     {
@@ -1099,7 +1099,7 @@
       "depth": 4,
       "content_length": 189092,
       "content_hash": "d005b73002c70b36",
-      "last_updated": "2025-11-28T23:29:52.683569",
+      "last_updated": "2025-12-21T18:59:18.828400",
       "is_updated": false
     },
     {
@@ -1117,7 +1117,7 @@
       "depth": 4,
       "content_length": 188444,
       "content_hash": "dfd46da325621c35",
-      "last_updated": "2025-11-28T23:29:52.695239",
+      "last_updated": "2025-12-21T18:59:18.843269",
       "is_updated": false
     },
     {
@@ -1135,7 +1135,7 @@
       "depth": 4,
       "content_length": 189144,
       "content_hash": "a3f93ab700e0315b",
-      "last_updated": "2025-11-28T23:29:52.707602",
+      "last_updated": "2025-12-21T18:59:18.856045",
       "is_updated": false
     },
     {
@@ -1153,7 +1153,7 @@
       "depth": 4,
       "content_length": 190447,
       "content_hash": "54efb724348d4261",
-      "last_updated": "2025-11-28T23:29:52.722902",
+      "last_updated": "2025-12-21T18:59:18.868119",
       "is_updated": false
     },
     {
@@ -1171,7 +1171,7 @@
       "depth": 4,
       "content_length": 187932,
       "content_hash": "ae1110d958a6e9b6",
-      "last_updated": "2025-11-28T23:29:52.736185",
+      "last_updated": "2025-12-21T18:59:18.881834",
       "is_updated": false
     },
     {
@@ -1189,7 +1189,7 @@
       "depth": 4,
       "content_length": 188553,
       "content_hash": "e3c58d21f2fd1317",
-      "last_updated": "2025-11-28T23:29:52.748579",
+      "last_updated": "2025-12-21T18:59:18.893661",
       "is_updated": false
     },
     {
@@ -1207,7 +1207,7 @@
       "depth": 4,
       "content_length": 203768,
       "content_hash": "b50eba0305bb5e8e",
-      "last_updated": "2025-11-28T23:29:52.761799",
+      "last_updated": "2025-12-21T18:59:18.907454",
       "is_updated": false
     },
     {
@@ -1225,7 +1225,7 @@
       "depth": 4,
       "content_length": 209239,
       "content_hash": "5995f6097b52ab89",
-      "last_updated": "2025-11-28T23:29:52.775033",
+      "last_updated": "2025-12-21T18:59:18.919950",
       "is_updated": false
     },
     {
@@ -1243,25 +1243,7 @@
       "depth": 4,
       "content_length": 187816,
       "content_hash": "297113ae991d5ba5",
-      "last_updated": "2025-11-28T23:29:52.787152",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_API_homepage_shoptype_api_getclassificationtree",
-      "file_path": "data/raw/docs/369f0b561655b4fb.html.json",
-      "filename": "369f0b561655b4fb.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/API/homepage/shoptype/api_getclassificationtree.html",
-      "title": "获取在店铺主页展示的商品分类",
-      "breadcrumbs": [
-        "API 接口",
-        "主页管理",
-        "商品分类",
-        "获取在店铺主页展示的商品分类"
-      ],
-      "depth": 4,
-      "content_length": 193375,
-      "content_hash": "369f0b561655b4fb",
-      "last_updated": "2025-11-28T23:29:52.805027",
+      "last_updated": "2025-12-21T18:59:18.931154",
       "is_updated": false
     },
     {
@@ -1279,7 +1261,25 @@
       "depth": 4,
       "content_length": 188439,
       "content_hash": "e284b78554dbaeac",
-      "last_updated": "2025-11-28T23:29:52.817391",
+      "last_updated": "2025-12-21T18:59:18.945004",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_API_homepage_shoptype_api_getclassificationtree",
+      "file_path": "data/raw/docs/369f0b561655b4fb.html.json",
+      "filename": "369f0b561655b4fb.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/API/homepage/shoptype/api_getclassificationtree.html",
+      "title": "获取在店铺主页展示的商品分类",
+      "breadcrumbs": [
+        "API 接口",
+        "主页管理",
+        "商品分类",
+        "获取在店铺主页展示的商品分类"
+      ],
+      "depth": 4,
+      "content_length": 193375,
+      "content_hash": "369f0b561655b4fb",
+      "last_updated": "2025-12-21T18:59:18.956854",
       "is_updated": false
     },
     {
@@ -1297,7 +1297,7 @@
       "depth": 4,
       "content_length": 188696,
       "content_hash": "3785ec4cf11d890d",
-      "last_updated": "2025-11-28T23:29:52.829886",
+      "last_updated": "2025-12-21T18:59:18.969392",
       "is_updated": false
     },
     {
@@ -1314,7 +1314,7 @@
       "depth": 3,
       "content_length": 237952,
       "content_hash": "9fc5c63584b4b784",
-      "last_updated": "2025-11-28T23:29:52.843421",
+      "last_updated": "2025-12-21T18:59:18.983882",
       "is_updated": false
     },
     {
@@ -1331,7 +1331,7 @@
       "depth": 3,
       "content_length": 188819,
       "content_hash": "a4f73e7cbf114ed3",
-      "last_updated": "2025-11-28T23:29:52.855834",
+      "last_updated": "2025-12-21T18:59:18.995988",
       "is_updated": false
     },
     {
@@ -1348,7 +1348,7 @@
       "depth": 3,
       "content_length": 243538,
       "content_hash": "f7e4c33999bfa1b6",
-      "last_updated": "2025-11-28T23:29:52.875979",
+      "last_updated": "2025-12-21T18:59:19.012963",
       "is_updated": false
     },
     {
@@ -1365,7 +1365,7 @@
       "depth": 3,
       "content_length": 191981,
       "content_hash": "e9bfbad35f37ab56",
-      "last_updated": "2025-11-28T23:29:52.882108",
+      "last_updated": "2025-12-21T18:59:19.020895",
       "is_updated": false
     },
     {
@@ -1382,7 +1382,7 @@
       "depth": 3,
       "content_length": 248465,
       "content_hash": "f9ff26eda1d902ca",
-      "last_updated": "2025-11-28T23:29:52.894368",
+      "last_updated": "2025-12-21T18:59:19.033903",
       "is_updated": false
     },
     {
@@ -1399,7 +1399,7 @@
       "depth": 3,
       "content_length": 210311,
       "content_hash": "dccc9c000a783086",
-      "last_updated": "2025-11-28T23:29:52.908129",
+      "last_updated": "2025-12-21T18:59:19.051292",
       "is_updated": false
     },
     {
@@ -1416,7 +1416,7 @@
       "depth": 3,
       "content_length": 199675,
       "content_hash": "aea672cf33357206",
-      "last_updated": "2025-11-28T23:29:52.920166",
+      "last_updated": "2025-12-21T18:59:19.066687",
       "is_updated": false
     },
     {
@@ -1433,7 +1433,7 @@
       "depth": 3,
       "content_length": 189929,
       "content_hash": "00502ac7deb01de6",
-      "last_updated": "2025-11-28T23:29:52.937530",
+      "last_updated": "2025-12-21T18:59:19.077743",
       "is_updated": false
     },
     {
@@ -1450,7 +1450,7 @@
       "depth": 3,
       "content_length": 189120,
       "content_hash": "04ec6bbc588a1f96",
-      "last_updated": "2025-11-28T23:29:52.949725",
+      "last_updated": "2025-12-21T18:59:19.091194",
       "is_updated": false
     },
     {
@@ -1467,7 +1467,7 @@
       "depth": 3,
       "content_length": 189407,
       "content_hash": "73098f3f495b082f",
-      "last_updated": "2025-11-28T23:29:52.962272",
+      "last_updated": "2025-12-21T18:59:19.103816",
       "is_updated": false
     },
     {
@@ -1484,7 +1484,7 @@
       "depth": 3,
       "content_length": 189325,
       "content_hash": "e4b2d0a7d1d88906",
-      "last_updated": "2025-11-28T23:29:52.975705",
+      "last_updated": "2025-12-21T18:59:19.118501",
       "is_updated": false
     },
     {
@@ -1501,7 +1501,7 @@
       "depth": 3,
       "content_length": 190413,
       "content_hash": "7185fd60f3f76774",
-      "last_updated": "2025-11-28T23:29:52.988392",
+      "last_updated": "2025-12-21T18:59:19.132637",
       "is_updated": false
     },
     {
@@ -1518,7 +1518,7 @@
       "depth": 3,
       "content_length": 189401,
       "content_hash": "9e2cbe254cc0817a",
-      "last_updated": "2025-11-28T23:29:53.001842",
+      "last_updated": "2025-12-21T18:59:19.145970",
       "is_updated": false
     },
     {
@@ -1535,7 +1535,7 @@
       "depth": 3,
       "content_length": 197598,
       "content_hash": "9cc0a7f7756cba1c",
-      "last_updated": "2025-11-28T23:29:53.015803",
+      "last_updated": "2025-12-21T18:59:19.160378",
       "is_updated": false
     },
     {
@@ -1552,7 +1552,7 @@
       "depth": 3,
       "content_length": 188648,
       "content_hash": "369caec8abb18d35",
-      "last_updated": "2025-11-28T23:29:53.027372",
+      "last_updated": "2025-12-21T18:59:19.171907",
       "is_updated": false
     },
     {
@@ -1569,7 +1569,7 @@
       "depth": 3,
       "content_length": 188172,
       "content_hash": "f9ed16a32d7bd236",
-      "last_updated": "2025-11-28T23:29:53.040536",
+      "last_updated": "2025-12-21T18:59:19.187277",
       "is_updated": false
     },
     {
@@ -1586,7 +1586,7 @@
       "depth": 3,
       "content_length": 190444,
       "content_hash": "b2964816144c3d06",
-      "last_updated": "2025-11-28T23:29:53.055141",
+      "last_updated": "2025-12-21T18:59:19.199246",
       "is_updated": false
     },
     {
@@ -1603,7 +1603,7 @@
       "depth": 3,
       "content_length": 190477,
       "content_hash": "5d90646dbaaf706a",
-      "last_updated": "2025-11-28T23:29:53.067375",
+      "last_updated": "2025-12-21T18:59:19.210883",
       "is_updated": false
     },
     {
@@ -1621,7 +1621,7 @@
       "depth": 4,
       "content_length": 192106,
       "content_hash": "30cad82b23946f4c",
-      "last_updated": "2025-11-28T23:29:53.080663",
+      "last_updated": "2025-12-21T18:59:19.230964",
       "is_updated": false
     },
     {
@@ -1639,7 +1639,7 @@
       "depth": 4,
       "content_length": 195597,
       "content_hash": "04ab4821b4613e2e",
-      "last_updated": "2025-11-28T23:29:53.093777",
+      "last_updated": "2025-12-21T18:59:19.242853",
       "is_updated": false
     },
     {
@@ -1657,7 +1657,7 @@
       "depth": 4,
       "content_length": 198803,
       "content_hash": "8ccc5409ec5d2bf6",
-      "last_updated": "2025-11-28T23:29:53.106127",
+      "last_updated": "2025-12-21T18:59:19.256078",
       "is_updated": false
     },
     {
@@ -1675,7 +1675,7 @@
       "depth": 4,
       "content_length": 190936,
       "content_hash": "7b78175429ad41ce",
-      "last_updated": "2025-11-28T23:29:53.118213",
+      "last_updated": "2025-12-21T18:59:19.269247",
       "is_updated": false
     },
     {
@@ -1693,7 +1693,7 @@
       "depth": 4,
       "content_length": 208775,
       "content_hash": "bbc3da9917c75514",
-      "last_updated": "2025-11-28T23:29:53.131141",
+      "last_updated": "2025-12-21T18:59:19.282074",
       "is_updated": false
     },
     {
@@ -1711,7 +1711,7 @@
       "depth": 4,
       "content_length": 211037,
       "content_hash": "0c8a564da3e739b7",
-      "last_updated": "2025-11-28T23:29:53.144510",
+      "last_updated": "2025-12-21T18:59:19.295814",
       "is_updated": false
     },
     {
@@ -1729,7 +1729,7 @@
       "depth": 4,
       "content_length": 191267,
       "content_hash": "12b4e86dae1affca",
-      "last_updated": "2025-11-28T23:29:53.158854",
+      "last_updated": "2025-12-21T18:59:19.310811",
       "is_updated": false
     },
     {
@@ -1747,7 +1747,7 @@
       "depth": 4,
       "content_length": 201006,
       "content_hash": "36633531929e1a87",
-      "last_updated": "2025-11-28T23:29:53.170173",
+      "last_updated": "2025-12-21T18:59:19.320912",
       "is_updated": false
     },
     {
@@ -1765,7 +1765,7 @@
       "depth": 4,
       "content_length": 191236,
       "content_hash": "97f672f9cb257532",
-      "last_updated": "2025-11-28T23:29:53.182713",
+      "last_updated": "2025-12-21T18:59:19.334265",
       "is_updated": false
     },
     {
@@ -1783,7 +1783,7 @@
       "depth": 4,
       "content_length": 189816,
       "content_hash": "43503a6e8780862d",
-      "last_updated": "2025-11-28T23:29:53.196760",
+      "last_updated": "2025-12-21T18:59:19.346578",
       "is_updated": false
     },
     {
@@ -1801,7 +1801,7 @@
       "depth": 4,
       "content_length": 199754,
       "content_hash": "bb166ed099a0ce43",
-      "last_updated": "2025-11-28T23:29:53.208865",
+      "last_updated": "2025-12-21T18:59:19.361905",
       "is_updated": false
     },
     {
@@ -1819,7 +1819,7 @@
       "depth": 4,
       "content_length": 190000,
       "content_hash": "a37abf1710290037",
-      "last_updated": "2025-11-28T23:29:53.220970",
+      "last_updated": "2025-12-21T18:59:19.378013",
       "is_updated": false
     },
     {
@@ -1837,7 +1837,7 @@
       "depth": 4,
       "content_length": 189199,
       "content_hash": "12649d284d3669ce",
-      "last_updated": "2025-11-28T23:29:53.234310",
+      "last_updated": "2025-12-21T18:59:19.389749",
       "is_updated": false
     },
     {
@@ -1855,7 +1855,7 @@
       "depth": 4,
       "content_length": 188898,
       "content_hash": "9b2da8aa78e3c070",
-      "last_updated": "2025-11-28T23:29:53.245817",
+      "last_updated": "2025-12-21T18:59:19.403450",
       "is_updated": false
     },
     {
@@ -1873,7 +1873,7 @@
       "depth": 4,
       "content_length": 197798,
       "content_hash": "5bd48e2e3f0f8ae9",
-      "last_updated": "2025-11-28T23:29:53.259659",
+      "last_updated": "2025-12-21T18:59:19.415265",
       "is_updated": false
     },
     {
@@ -1891,7 +1891,7 @@
       "depth": 4,
       "content_length": 188100,
       "content_hash": "343a6f0961f34d04",
-      "last_updated": "2025-11-28T23:29:53.273974",
+      "last_updated": "2025-12-21T18:59:19.427881",
       "is_updated": false
     },
     {
@@ -1909,7 +1909,7 @@
       "depth": 4,
       "content_length": 188075,
       "content_hash": "d60bf1c96a1678ab",
-      "last_updated": "2025-11-28T23:29:53.285661",
+      "last_updated": "2025-12-21T18:59:19.441686",
       "is_updated": false
     },
     {
@@ -1927,7 +1927,7 @@
       "depth": 4,
       "content_length": 192806,
       "content_hash": "e0c4a7687e494243",
-      "last_updated": "2025-11-28T23:29:53.298954",
+      "last_updated": "2025-12-21T18:59:19.454545",
       "is_updated": false
     },
     {
@@ -1945,7 +1945,7 @@
       "depth": 4,
       "content_length": 195428,
       "content_hash": "b20312f9c6f9492f",
-      "last_updated": "2025-11-28T23:29:53.311495",
+      "last_updated": "2025-12-21T18:59:19.468303",
       "is_updated": false
     },
     {
@@ -1963,7 +1963,7 @@
       "depth": 4,
       "content_length": 189053,
       "content_hash": "f8c3825097238f16",
-      "last_updated": "2025-11-28T23:29:53.325036",
+      "last_updated": "2025-12-21T18:59:19.480829",
       "is_updated": false
     },
     {
@@ -1981,7 +1981,7 @@
       "depth": 4,
       "content_length": 189757,
       "content_hash": "b818d3f9129f12ec",
-      "last_updated": "2025-11-28T23:29:53.337416",
+      "last_updated": "2025-12-21T18:59:19.493139",
       "is_updated": false
     },
     {
@@ -1999,7 +1999,7 @@
       "depth": 4,
       "content_length": 188775,
       "content_hash": "a100eb45c8c1f7cb",
-      "last_updated": "2025-11-28T23:29:53.350642",
+      "last_updated": "2025-12-21T18:59:19.506346",
       "is_updated": false
     },
     {
@@ -2016,7 +2016,7 @@
       "depth": 3,
       "content_length": 222204,
       "content_hash": "d04179241f41bbd1",
-      "last_updated": "2025-11-28T23:29:53.363945",
+      "last_updated": "2025-12-21T18:59:19.519706",
       "is_updated": false
     },
     {
@@ -2033,7 +2033,7 @@
       "depth": 3,
       "content_length": 212948,
       "content_hash": "d1734348dbdf2c1a",
-      "last_updated": "2025-11-28T23:29:53.374712",
+      "last_updated": "2025-12-21T18:59:19.531297",
       "is_updated": false
     },
     {
@@ -2050,7 +2050,7 @@
       "depth": 3,
       "content_length": 203654,
       "content_hash": "c5983c72e3a18693",
-      "last_updated": "2025-11-28T23:29:53.387814",
+      "last_updated": "2025-12-21T18:59:19.545207",
       "is_updated": false
     },
     {
@@ -2067,7 +2067,7 @@
       "depth": 3,
       "content_length": 203473,
       "content_hash": "e0634e4674e35e2e",
-      "last_updated": "2025-11-28T23:29:53.401779",
+      "last_updated": "2025-12-21T18:59:19.556886",
       "is_updated": false
     },
     {
@@ -2084,7 +2084,7 @@
       "depth": 3,
       "content_length": 200953,
       "content_hash": "1660cc00ce6a1c06",
-      "last_updated": "2025-11-28T23:29:53.414671",
+      "last_updated": "2025-12-21T18:59:19.571526",
       "is_updated": false
     },
     {
@@ -2101,7 +2101,7 @@
       "depth": 3,
       "content_length": 190836,
       "content_hash": "b5b62152f7c4ce82",
-      "last_updated": "2025-11-28T23:29:53.426510",
+      "last_updated": "2025-12-21T18:59:19.583133",
       "is_updated": false
     },
     {
@@ -2118,7 +2118,7 @@
       "depth": 3,
       "content_length": 198632,
       "content_hash": "3638c0cd510a4cb8",
-      "last_updated": "2025-11-28T23:29:53.439983",
+      "last_updated": "2025-12-21T18:59:19.595445",
       "is_updated": false
     },
     {
@@ -2135,7 +2135,7 @@
       "depth": 3,
       "content_length": 188495,
       "content_hash": "8ae5e3d13df8f0d9",
-      "last_updated": "2025-11-28T23:29:53.451218",
+      "last_updated": "2025-12-21T18:59:19.609337",
       "is_updated": false
     },
     {
@@ -2152,7 +2152,7 @@
       "depth": 3,
       "content_length": 189806,
       "content_hash": "aa1b64961edda2a9",
-      "last_updated": "2025-11-28T23:29:53.464426",
+      "last_updated": "2025-12-21T18:59:19.623325",
       "is_updated": false
     },
     {
@@ -2169,7 +2169,7 @@
       "depth": 3,
       "content_length": 192342,
       "content_hash": "a2a0a8af95ad8214",
-      "last_updated": "2025-11-28T23:29:53.476516",
+      "last_updated": "2025-12-21T18:59:19.635014",
       "is_updated": false
     },
     {
@@ -2186,7 +2186,7 @@
       "depth": 3,
       "content_length": 213994,
       "content_hash": "42f9c248955327c9",
-      "last_updated": "2025-11-28T23:29:53.489712",
+      "last_updated": "2025-12-21T18:59:19.649477",
       "is_updated": false
     },
     {
@@ -2203,7 +2203,7 @@
       "depth": 3,
       "content_length": 196217,
       "content_hash": "b2474be454a1de91",
-      "last_updated": "2025-11-28T23:29:53.502785",
+      "last_updated": "2025-12-21T18:59:19.662378",
       "is_updated": false
     },
     {
@@ -2220,7 +2220,7 @@
       "depth": 3,
       "content_length": 292132,
       "content_hash": "c2a81775f8b38193",
-      "last_updated": "2025-11-28T23:29:53.514116",
+      "last_updated": "2025-12-21T18:59:19.674167",
       "is_updated": false
     },
     {
@@ -2237,7 +2237,7 @@
       "depth": 3,
       "content_length": 194912,
       "content_hash": "8e1e6b2fc4651405",
-      "last_updated": "2025-11-28T23:29:53.527335",
+      "last_updated": "2025-12-21T18:59:19.687915",
       "is_updated": false
     },
     {
@@ -2254,7 +2254,7 @@
       "depth": 3,
       "content_length": 192206,
       "content_hash": "297222aec666b79e",
-      "last_updated": "2025-11-28T23:29:53.540966",
+      "last_updated": "2025-12-21T18:59:19.700479",
       "is_updated": false
     },
     {
@@ -2271,7 +2271,7 @@
       "depth": 3,
       "content_length": 189210,
       "content_hash": "0073401ab505dc71",
-      "last_updated": "2025-11-28T23:29:53.553658",
+      "last_updated": "2025-12-21T18:59:19.713896",
       "is_updated": false
     },
     {
@@ -2288,7 +2288,7 @@
       "depth": 3,
       "content_length": 192461,
       "content_hash": "2bedca58479ce3ef",
-      "last_updated": "2025-11-28T23:29:53.568194",
+      "last_updated": "2025-12-21T18:59:19.726784",
       "is_updated": false
     },
     {
@@ -2305,7 +2305,7 @@
       "depth": 3,
       "content_length": 194603,
       "content_hash": "f5c1a803f26506e8",
-      "last_updated": "2025-11-28T23:29:53.578267",
+      "last_updated": "2025-12-21T18:59:19.746419",
       "is_updated": false
     },
     {
@@ -2322,7 +2322,7 @@
       "depth": 3,
       "content_length": 188544,
       "content_hash": "4b57198b22dc23d5",
-      "last_updated": "2025-11-28T23:29:53.592147",
+      "last_updated": "2025-12-21T18:59:19.759543",
       "is_updated": false
     },
     {
@@ -2339,7 +2339,7 @@
       "depth": 3,
       "content_length": 188549,
       "content_hash": "e40bd6036b65e602",
-      "last_updated": "2025-11-28T23:29:53.605561",
+      "last_updated": "2025-12-21T18:59:19.772487",
       "is_updated": false
     },
     {
@@ -2356,7 +2356,7 @@
       "depth": 3,
       "content_length": 191638,
       "content_hash": "c8b502c0245f970e",
-      "last_updated": "2025-11-28T23:29:53.618077",
+      "last_updated": "2025-12-21T18:59:19.786516",
       "is_updated": false
     },
     {
@@ -2373,7 +2373,7 @@
       "depth": 3,
       "content_length": 188116,
       "content_hash": "9416419c0414eca0",
-      "last_updated": "2025-11-28T23:29:53.635562",
+      "last_updated": "2025-12-21T18:59:19.799881",
       "is_updated": false
     },
     {
@@ -2390,7 +2390,7 @@
       "depth": 3,
       "content_length": 188399,
       "content_hash": "1944ce707a11c9ed",
-      "last_updated": "2025-11-28T23:29:53.650802",
+      "last_updated": "2025-12-21T18:59:19.812178",
       "is_updated": false
     },
     {
@@ -2407,7 +2407,7 @@
       "depth": 3,
       "content_length": 188862,
       "content_hash": "2f2cba754859205d",
-      "last_updated": "2025-11-28T23:29:53.661744",
+      "last_updated": "2025-12-21T18:59:19.826730",
       "is_updated": false
     },
     {
@@ -2424,7 +2424,7 @@
       "depth": 3,
       "content_length": 188412,
       "content_hash": "e1a5e887f1e80800",
-      "last_updated": "2025-11-28T23:29:53.674958",
+      "last_updated": "2025-12-21T18:59:19.838093",
       "is_updated": false
     },
     {
@@ -2441,7 +2441,7 @@
       "depth": 3,
       "content_length": 188397,
       "content_hash": "7989511b8a396a27",
-      "last_updated": "2025-11-28T23:29:53.687967",
+      "last_updated": "2025-12-21T18:59:19.852203",
       "is_updated": false
     },
     {
@@ -2458,7 +2458,7 @@
       "depth": 3,
       "content_length": 195379,
       "content_hash": "222b9669f260fd42",
-      "last_updated": "2025-11-28T23:29:53.700682",
+      "last_updated": "2025-12-21T18:59:19.864644",
       "is_updated": false
     },
     {
@@ -2475,7 +2475,7 @@
       "depth": 3,
       "content_length": 189825,
       "content_hash": "76a09fb1bcd7a4a0",
-      "last_updated": "2025-11-28T23:29:53.714707",
+      "last_updated": "2025-12-21T18:59:19.880414",
       "is_updated": false
     },
     {
@@ -2492,7 +2492,7 @@
       "depth": 3,
       "content_length": 187808,
       "content_hash": "b0e82ad0634fe7fd",
-      "last_updated": "2025-11-28T23:29:53.726603",
+      "last_updated": "2025-12-21T18:59:19.893848",
       "is_updated": false
     },
     {
@@ -2509,7 +2509,7 @@
       "depth": 3,
       "content_length": 187755,
       "content_hash": "965e5e970c9b903b",
-      "last_updated": "2025-11-28T23:29:53.739582",
+      "last_updated": "2025-12-21T18:59:19.907217",
       "is_updated": false
     },
     {
@@ -2526,7 +2526,7 @@
       "depth": 3,
       "content_length": 190625,
       "content_hash": "aa13257430163d42",
-      "last_updated": "2025-11-28T23:29:53.753244",
+      "last_updated": "2025-12-21T18:59:19.920041",
       "is_updated": false
     },
     {
@@ -2543,7 +2543,7 @@
       "depth": 3,
       "content_length": 188580,
       "content_hash": "5d1dc53d21f85441",
-      "last_updated": "2025-11-28T23:29:53.764951",
+      "last_updated": "2025-12-21T18:59:19.933108",
       "is_updated": false
     },
     {
@@ -2560,25 +2560,7 @@
       "depth": 3,
       "content_length": 189740,
       "content_hash": "ed92e8115f939e3f",
-      "last_updated": "2025-11-28T23:29:53.778625",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_API_funds_funds_api_getbankacct",
-      "file_path": "data/raw/docs/423bf0cad3242f7d.html.json",
-      "filename": "423bf0cad3242f7d.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/API/funds/funds/api_getbankacct.html",
-      "title": "获取结算账户",
-      "breadcrumbs": [
-        "API 接口",
-        "资金结算",
-        "资金账户",
-        "获取结算账户"
-      ],
-      "depth": 4,
-      "content_length": 190452,
-      "content_hash": "423bf0cad3242f7d",
-      "last_updated": "2025-11-28T23:29:53.797718",
+      "last_updated": "2025-12-21T18:59:19.945964",
       "is_updated": false
     },
     {
@@ -2596,7 +2578,25 @@
       "depth": 4,
       "content_length": 188205,
       "content_hash": "36a08c620e069a40",
-      "last_updated": "2025-11-28T23:29:53.810837",
+      "last_updated": "2025-12-21T18:59:19.959013",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_API_funds_funds_api_getbankacct",
+      "file_path": "data/raw/docs/423bf0cad3242f7d.html.json",
+      "filename": "423bf0cad3242f7d.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/API/funds/funds/api_getbankacct.html",
+      "title": "获取结算账户",
+      "breadcrumbs": [
+        "API 接口",
+        "资金结算",
+        "资金账户",
+        "获取结算账户"
+      ],
+      "depth": 4,
+      "content_length": 190452,
+      "content_hash": "423bf0cad3242f7d",
+      "last_updated": "2025-12-21T18:59:19.971129",
       "is_updated": false
     },
     {
@@ -2614,7 +2614,7 @@
       "depth": 4,
       "content_length": 197095,
       "content_hash": "55428436e38156f1",
-      "last_updated": "2025-11-28T23:29:53.823467",
+      "last_updated": "2025-12-21T18:59:19.984086",
       "is_updated": false
     },
     {
@@ -2632,7 +2632,7 @@
       "depth": 4,
       "content_length": 190282,
       "content_hash": "0106f8b26375808e",
-      "last_updated": "2025-11-28T23:29:53.835454",
+      "last_updated": "2025-12-21T18:59:19.997385",
       "is_updated": false
     },
     {
@@ -2650,7 +2650,7 @@
       "depth": 4,
       "content_length": 191724,
       "content_hash": "6f78b78dad94de95",
-      "last_updated": "2025-11-28T23:29:53.848547",
+      "last_updated": "2025-12-21T18:59:20.009350",
       "is_updated": false
     },
     {
@@ -2668,7 +2668,7 @@
       "depth": 4,
       "content_length": 189865,
       "content_hash": "c2727625d2ac323a",
-      "last_updated": "2025-11-28T23:29:53.861524",
+      "last_updated": "2025-12-21T18:59:20.022461",
       "is_updated": false
     },
     {
@@ -2686,7 +2686,7 @@
       "depth": 4,
       "content_length": 191720,
       "content_hash": "c2b1083138d16571",
-      "last_updated": "2025-11-28T23:29:53.875410",
+      "last_updated": "2025-12-21T18:59:20.036473",
       "is_updated": false
     },
     {
@@ -2704,7 +2704,7 @@
       "depth": 4,
       "content_length": 189392,
       "content_hash": "81671d09704b2381",
-      "last_updated": "2025-11-28T23:29:53.888511",
+      "last_updated": "2025-12-21T18:59:20.049719",
       "is_updated": false
     },
     {
@@ -2722,7 +2722,7 @@
       "depth": 4,
       "content_length": 212333,
       "content_hash": "f3478175963c2c6c",
-      "last_updated": "2025-11-28T23:29:53.899275",
+      "last_updated": "2025-12-21T18:59:20.062783",
       "is_updated": false
     },
     {
@@ -2740,7 +2740,7 @@
       "depth": 4,
       "content_length": 190544,
       "content_hash": "236818d55b648668",
-      "last_updated": "2025-11-28T23:29:53.911909",
+      "last_updated": "2025-12-21T18:59:20.074323",
       "is_updated": false
     },
     {
@@ -2758,7 +2758,7 @@
       "depth": 4,
       "content_length": 191141,
       "content_hash": "d820996018850121",
-      "last_updated": "2025-11-28T23:29:53.924967",
+      "last_updated": "2025-12-21T18:59:20.086953",
       "is_updated": false
     },
     {
@@ -2776,7 +2776,7 @@
       "depth": 4,
       "content_length": 190051,
       "content_hash": "4f57b79ed73993db",
-      "last_updated": "2025-11-28T23:29:53.937678",
+      "last_updated": "2025-12-21T18:59:20.100663",
       "is_updated": false
     },
     {
@@ -2794,7 +2794,7 @@
       "depth": 4,
       "content_length": 191410,
       "content_hash": "aed9ebfae6e6c99f",
-      "last_updated": "2025-11-28T23:29:53.950062",
+      "last_updated": "2025-12-21T18:59:20.113062",
       "is_updated": false
     },
     {
@@ -2812,7 +2812,7 @@
       "depth": 4,
       "content_length": 191498,
       "content_hash": "4210e31091b84fc7",
-      "last_updated": "2025-11-28T23:29:53.962614",
+      "last_updated": "2025-12-21T18:59:20.124848",
       "is_updated": false
     },
     {
@@ -2830,7 +2830,7 @@
       "depth": 4,
       "content_length": 188403,
       "content_hash": "ecf2def3f62324ae",
-      "last_updated": "2025-11-28T23:29:53.975423",
+      "last_updated": "2025-12-21T18:59:20.138753",
       "is_updated": false
     },
     {
@@ -2848,7 +2848,7 @@
       "depth": 4,
       "content_length": 190704,
       "content_hash": "8e7f71f2bd3d2947",
-      "last_updated": "2025-11-28T23:29:53.992757",
+      "last_updated": "2025-12-21T18:59:20.150545",
       "is_updated": false
     },
     {
@@ -2865,7 +2865,7 @@
       "depth": 3,
       "content_length": 207544,
       "content_hash": "d7a5f035b2308d3b",
-      "last_updated": "2025-11-28T23:29:54.005697",
+      "last_updated": "2025-12-21T18:59:20.172977",
       "is_updated": false
     },
     {
@@ -2882,7 +2882,7 @@
       "depth": 3,
       "content_length": 206121,
       "content_hash": "e95644e77b997481",
-      "last_updated": "2025-11-28T23:29:54.019326",
+      "last_updated": "2025-12-21T18:59:20.184572",
       "is_updated": false
     },
     {
@@ -2899,7 +2899,7 @@
       "depth": 3,
       "content_length": 192800,
       "content_hash": "4a630643cc05dd7c",
-      "last_updated": "2025-11-28T23:29:54.031456",
+      "last_updated": "2025-12-21T18:59:20.199248",
       "is_updated": false
     },
     {
@@ -2916,7 +2916,7 @@
       "depth": 3,
       "content_length": 193953,
       "content_hash": "1659fbfe4e8f19b8",
-      "last_updated": "2025-11-28T23:29:54.044541",
+      "last_updated": "2025-12-21T18:59:20.212841",
       "is_updated": false
     },
     {
@@ -2933,7 +2933,7 @@
       "depth": 3,
       "content_length": 192794,
       "content_hash": "6d45628edb3a8198",
-      "last_updated": "2025-11-28T23:29:54.058498",
+      "last_updated": "2025-12-21T18:59:20.225154",
       "is_updated": false
     },
     {
@@ -2950,7 +2950,7 @@
       "depth": 3,
       "content_length": 205667,
       "content_hash": "27af318c67fd31fd",
-      "last_updated": "2025-11-28T23:29:54.071120",
+      "last_updated": "2025-12-21T18:59:20.237889",
       "is_updated": false
     },
     {
@@ -2967,7 +2967,7 @@
       "depth": 3,
       "content_length": 189091,
       "content_hash": "553a76c731186a7d",
-      "last_updated": "2025-11-28T23:29:54.082526",
+      "last_updated": "2025-12-21T18:59:20.250344",
       "is_updated": false
     },
     {
@@ -2984,7 +2984,7 @@
       "depth": 3,
       "content_length": 190449,
       "content_hash": "56119c6e3d67711e",
-      "last_updated": "2025-11-28T23:29:54.095152",
+      "last_updated": "2025-12-21T18:59:20.269203",
       "is_updated": false
     },
     {
@@ -3001,7 +3001,7 @@
       "depth": 3,
       "content_length": 216100,
       "content_hash": "2b09bc7f315e8e07",
-      "last_updated": "2025-11-28T23:29:54.107479",
+      "last_updated": "2025-12-21T18:59:20.295804",
       "is_updated": false
     },
     {
@@ -3018,7 +3018,7 @@
       "depth": 3,
       "content_length": 190477,
       "content_hash": "bcbfd4e4272b5f2c",
-      "last_updated": "2025-11-28T23:29:54.121532",
+      "last_updated": "2025-12-21T18:59:20.309473",
       "is_updated": false
     },
     {
@@ -3035,7 +3035,7 @@
       "depth": 3,
       "content_length": 189722,
       "content_hash": "aad70078db526993",
-      "last_updated": "2025-11-28T23:29:54.133089",
+      "last_updated": "2025-12-21T18:59:20.321624",
       "is_updated": false
     },
     {
@@ -3052,7 +3052,7 @@
       "depth": 3,
       "content_length": 192597,
       "content_hash": "3b60b4b732092c8d",
-      "last_updated": "2025-11-28T23:29:54.146900",
+      "last_updated": "2025-12-21T18:59:20.334458",
       "is_updated": false
     },
     {
@@ -3069,7 +3069,7 @@
       "depth": 3,
       "content_length": 208384,
       "content_hash": "2d71b7c0ba8f621d",
-      "last_updated": "2025-11-28T23:29:54.159590",
+      "last_updated": "2025-12-21T18:59:20.346845",
       "is_updated": false
     },
     {
@@ -3086,7 +3086,7 @@
       "depth": 3,
       "content_length": 205922,
       "content_hash": "a26be6f187eb746f",
-      "last_updated": "2025-11-28T23:29:54.170645",
+      "last_updated": "2025-12-21T18:59:20.361151",
       "is_updated": false
     },
     {
@@ -3103,7 +3103,7 @@
       "depth": 3,
       "content_length": 188707,
       "content_hash": "6b46c4f12b7b1187",
-      "last_updated": "2025-11-28T23:29:54.184149",
+      "last_updated": "2025-12-21T18:59:20.372321",
       "is_updated": false
     },
     {
@@ -3120,7 +3120,7 @@
       "depth": 3,
       "content_length": 188928,
       "content_hash": "188ee3114c22ca78",
-      "last_updated": "2025-11-28T23:29:54.197138",
+      "last_updated": "2025-12-21T18:59:20.386160",
       "is_updated": false
     },
     {
@@ -3137,7 +3137,7 @@
       "depth": 3,
       "content_length": 189015,
       "content_hash": "f638d902e1a7c06f",
-      "last_updated": "2025-11-28T23:29:54.209589",
+      "last_updated": "2025-12-21T18:59:20.398711",
       "is_updated": false
     },
     {
@@ -3154,7 +3154,7 @@
       "depth": 3,
       "content_length": 189047,
       "content_hash": "4e453ab48d6093ae",
-      "last_updated": "2025-11-28T23:29:54.223367",
+      "last_updated": "2025-12-21T18:59:20.412017",
       "is_updated": false
     },
     {
@@ -3171,7 +3171,7 @@
       "depth": 3,
       "content_length": 199609,
       "content_hash": "fe8b8e9cc09fc43c",
-      "last_updated": "2025-11-28T23:29:54.235583",
+      "last_updated": "2025-12-21T18:59:20.426566",
       "is_updated": false
     },
     {
@@ -3188,7 +3188,7 @@
       "depth": 3,
       "content_length": 188911,
       "content_hash": "fcdf973129e31113",
-      "last_updated": "2025-11-28T23:29:54.247094",
+      "last_updated": "2025-12-21T18:59:20.438676",
       "is_updated": false
     },
     {
@@ -3205,7 +3205,7 @@
       "depth": 3,
       "content_length": 190235,
       "content_hash": "8250b334927e4676",
-      "last_updated": "2025-11-28T23:29:54.260294",
+      "last_updated": "2025-12-21T18:59:20.450638",
       "is_updated": false
     },
     {
@@ -3222,7 +3222,7 @@
       "depth": 3,
       "content_length": 189891,
       "content_hash": "b0026e73a67af65b",
-      "last_updated": "2025-11-28T23:29:54.272891",
+      "last_updated": "2025-12-21T18:59:20.463721",
       "is_updated": false
     },
     {
@@ -3239,7 +3239,7 @@
       "depth": 3,
       "content_length": 190709,
       "content_hash": "7224c1926f408ad8",
-      "last_updated": "2025-11-28T23:29:54.285774",
+      "last_updated": "2025-12-21T18:59:20.477305",
       "is_updated": false
     },
     {
@@ -3256,7 +3256,7 @@
       "depth": 3,
       "content_length": 189546,
       "content_hash": "ce658dc323941e55",
-      "last_updated": "2025-11-28T23:29:54.299282",
+      "last_updated": "2025-12-21T18:59:20.490490",
       "is_updated": false
     },
     {
@@ -3273,7 +3273,7 @@
       "depth": 3,
       "content_length": 191060,
       "content_hash": "f7b80c036200798f",
-      "last_updated": "2025-11-28T23:29:54.312001",
+      "last_updated": "2025-12-21T18:59:20.502964",
       "is_updated": false
     },
     {
@@ -3290,7 +3290,7 @@
       "depth": 3,
       "content_length": 192012,
       "content_hash": "86b4f1c694ddd2b3",
-      "last_updated": "2025-11-28T23:29:54.327049",
+      "last_updated": "2025-12-21T18:59:20.516630",
       "is_updated": false
     },
     {
@@ -3307,7 +3307,7 @@
       "depth": 3,
       "content_length": 202700,
       "content_hash": "2f4892fa59bb860f",
-      "last_updated": "2025-11-28T23:29:54.337675",
+      "last_updated": "2025-12-21T18:59:20.528223",
       "is_updated": false
     },
     {
@@ -3324,7 +3324,7 @@
       "depth": 3,
       "content_length": 193148,
       "content_hash": "0a21da9958473e87",
-      "last_updated": "2025-11-28T23:29:54.351057",
+      "last_updated": "2025-12-21T18:59:20.543129",
       "is_updated": false
     },
     {
@@ -3341,7 +3341,7 @@
       "depth": 3,
       "content_length": 198170,
       "content_hash": "0245e86beb3bd2c2",
-      "last_updated": "2025-11-28T23:29:54.364136",
+      "last_updated": "2025-12-21T18:59:20.557212",
       "is_updated": false
     },
     {
@@ -3358,7 +3358,7 @@
       "depth": 3,
       "content_length": 194582,
       "content_hash": "9d7f9b576b8acb0c",
-      "last_updated": "2025-11-28T23:29:54.377521",
+      "last_updated": "2025-12-21T18:59:20.569006",
       "is_updated": false
     },
     {
@@ -3375,7 +3375,7 @@
       "depth": 3,
       "content_length": 195786,
       "content_hash": "a0c6ad0cbb109065",
-      "last_updated": "2025-11-28T23:29:54.391151",
+      "last_updated": "2025-12-21T18:59:20.583168",
       "is_updated": false
     },
     {
@@ -3392,7 +3392,7 @@
       "depth": 3,
       "content_length": 191148,
       "content_hash": "a24298d108e97bbc",
-      "last_updated": "2025-11-28T23:29:54.403162",
+      "last_updated": "2025-12-21T18:59:20.594524",
       "is_updated": false
     },
     {
@@ -3409,7 +3409,7 @@
       "depth": 3,
       "content_length": 189212,
       "content_hash": "497ddad824cb2d8c",
-      "last_updated": "2025-11-28T23:29:54.415467",
+      "last_updated": "2025-12-21T18:59:20.607763",
       "is_updated": false
     },
     {
@@ -3426,7 +3426,7 @@
       "depth": 3,
       "content_length": 189005,
       "content_hash": "0d30c0152dc9c95f",
-      "last_updated": "2025-11-28T23:29:54.428289",
+      "last_updated": "2025-12-21T18:59:20.620483",
       "is_updated": false
     },
     {
@@ -3443,7 +3443,7 @@
       "depth": 3,
       "content_length": 201183,
       "content_hash": "788a70929ffe7351",
-      "last_updated": "2025-11-28T23:29:54.441637",
+      "last_updated": "2025-12-21T18:59:20.632887",
       "is_updated": false
     },
     {
@@ -3461,7 +3461,7 @@
       "depth": 4,
       "content_length": 197700,
       "content_hash": "4e36bdaa316ad55a",
-      "last_updated": "2025-11-28T23:29:54.454129",
+      "last_updated": "2025-12-21T18:59:20.645116",
       "is_updated": false
     },
     {
@@ -3479,7 +3479,7 @@
       "depth": 4,
       "content_length": 189144,
       "content_hash": "01dc18fedc6c26c5",
-      "last_updated": "2025-11-28T23:29:54.466416",
+      "last_updated": "2025-12-21T18:59:20.658385",
       "is_updated": false
     },
     {
@@ -3497,7 +3497,7 @@
       "depth": 4,
       "content_length": 196035,
       "content_hash": "efa96a280dee180c",
-      "last_updated": "2025-11-28T23:29:54.479665",
+      "last_updated": "2025-12-21T18:59:20.673084",
       "is_updated": false
     },
     {
@@ -3515,7 +3515,7 @@
       "depth": 4,
       "content_length": 196868,
       "content_hash": "192b41e58dd0c01b",
-      "last_updated": "2025-11-28T23:29:54.490995",
+      "last_updated": "2025-12-21T18:59:20.687289",
       "is_updated": false
     },
     {
@@ -3533,7 +3533,7 @@
       "depth": 4,
       "content_length": 188744,
       "content_hash": "3fd61c2152cfdef2",
-      "last_updated": "2025-11-28T23:29:54.505153",
+      "last_updated": "2025-12-21T18:59:20.699500",
       "is_updated": false
     },
     {
@@ -3551,7 +3551,7 @@
       "depth": 4,
       "content_length": 217312,
       "content_hash": "2dec450077fd640a",
-      "last_updated": "2025-11-28T23:29:54.517988",
+      "last_updated": "2025-12-21T18:59:20.710960",
       "is_updated": false
     },
     {
@@ -3569,7 +3569,7 @@
       "depth": 4,
       "content_length": 214405,
       "content_hash": "9664b57e7a5fc196",
-      "last_updated": "2025-11-28T23:29:54.530869",
+      "last_updated": "2025-12-21T18:59:20.724413",
       "is_updated": false
     },
     {
@@ -3587,7 +3587,7 @@
       "depth": 4,
       "content_length": 189028,
       "content_hash": "f5ae72e5560a0860",
-      "last_updated": "2025-11-28T23:29:54.545080",
+      "last_updated": "2025-12-21T18:59:20.735882",
       "is_updated": false
     },
     {
@@ -3605,7 +3605,7 @@
       "depth": 4,
       "content_length": 217273,
       "content_hash": "cd6e030d28598042",
-      "last_updated": "2025-11-28T23:29:54.556749",
+      "last_updated": "2025-12-21T18:59:20.750532",
       "is_updated": false
     },
     {
@@ -3623,7 +3623,7 @@
       "depth": 4,
       "content_length": 194707,
       "content_hash": "0beea4f2bcc8f16e",
-      "last_updated": "2025-11-28T23:29:54.568585",
+      "last_updated": "2025-12-21T18:59:20.765100",
       "is_updated": false
     },
     {
@@ -3641,7 +3641,7 @@
       "depth": 4,
       "content_length": 196620,
       "content_hash": "54c1190d4e6cf04d",
-      "last_updated": "2025-11-28T23:29:54.581311",
+      "last_updated": "2025-12-21T18:59:20.776899",
       "is_updated": false
     },
     {
@@ -3659,7 +3659,7 @@
       "depth": 4,
       "content_length": 189941,
       "content_hash": "409b617b9a03bbb0",
-      "last_updated": "2025-11-28T23:29:54.594839",
+      "last_updated": "2025-12-21T18:59:20.789388",
       "is_updated": false
     },
     {
@@ -3677,7 +3677,7 @@
       "depth": 4,
       "content_length": 195620,
       "content_hash": "a69a9f57bbaa3a6c",
-      "last_updated": "2025-11-28T23:29:54.606120",
+      "last_updated": "2025-12-21T18:59:20.803521",
       "is_updated": false
     },
     {
@@ -3695,7 +3695,7 @@
       "depth": 4,
       "content_length": 198165,
       "content_hash": "dd9a1988586447f4",
-      "last_updated": "2025-11-28T23:29:54.619332",
+      "last_updated": "2025-12-21T18:59:20.815394",
       "is_updated": false
     },
     {
@@ -3713,7 +3713,7 @@
       "depth": 4,
       "content_length": 196611,
       "content_hash": "3b5c74a8f2a5d3ea",
-      "last_updated": "2025-11-28T23:29:54.631247",
+      "last_updated": "2025-12-21T18:59:20.829993",
       "is_updated": false
     },
     {
@@ -3731,7 +3731,7 @@
       "depth": 4,
       "content_length": 209517,
       "content_hash": "d01ec9570d16fe56",
-      "last_updated": "2025-11-28T23:29:54.644825",
+      "last_updated": "2025-12-21T18:59:20.841715",
       "is_updated": false
     },
     {
@@ -3749,7 +3749,7 @@
       "depth": 4,
       "content_length": 195316,
       "content_hash": "a8e5dff8494a0cdc",
-      "last_updated": "2025-11-28T23:29:54.657579",
+      "last_updated": "2025-12-21T18:59:20.853127",
       "is_updated": false
     },
     {
@@ -3767,7 +3767,7 @@
       "depth": 4,
       "content_length": 200640,
       "content_hash": "5637ab125e98ab79",
-      "last_updated": "2025-11-28T23:29:54.669618",
+      "last_updated": "2025-12-21T18:59:20.869201",
       "is_updated": false
     },
     {
@@ -3785,25 +3785,7 @@
       "depth": 4,
       "content_length": 242771,
       "content_hash": "0bbaf334477b7cd3",
-      "last_updated": "2025-11-28T23:29:54.683806",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_addsuborder",
-      "file_path": "data/raw/docs/09ba245fd9840cf5.html.json",
-      "filename": "09ba245fd9840cf5.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/API/channels-shop-delivery/ewaybill/api_ewaybill_addsuborder.html",
-      "title": "电子面单子件追加",
-      "breadcrumbs": [
-        "API 接口",
-        "物流发货",
-        "电子面单",
-        "电子面单子件追加"
-      ],
-      "depth": 4,
-      "content_length": 195965,
-      "content_hash": "09ba245fd9840cf5",
-      "last_updated": "2025-11-28T23:29:54.696331",
+      "last_updated": "2025-12-21T18:59:20.882480",
       "is_updated": false
     },
     {
@@ -3821,7 +3803,25 @@
       "depth": 4,
       "content_length": 191120,
       "content_hash": "73cd34c360c41346",
-      "last_updated": "2025-11-28T23:29:54.710841",
+      "last_updated": "2025-12-21T18:59:20.897590",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_addsuborder",
+      "file_path": "data/raw/docs/09ba245fd9840cf5.html.json",
+      "filename": "09ba245fd9840cf5.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/API/channels-shop-delivery/ewaybill/api_ewaybill_addsuborder.html",
+      "title": "电子面单子件追加",
+      "breadcrumbs": [
+        "API 接口",
+        "物流发货",
+        "电子面单",
+        "电子面单子件追加"
+      ],
+      "depth": 4,
+      "content_length": 195965,
+      "content_hash": "09ba245fd9840cf5",
+      "last_updated": "2025-12-21T18:59:20.910526",
       "is_updated": false
     },
     {
@@ -3839,7 +3839,7 @@
       "depth": 4,
       "content_length": 214848,
       "content_hash": "83517ddb3d1f530f",
-      "last_updated": "2025-11-28T23:29:54.722507",
+      "last_updated": "2025-12-21T18:59:20.924226",
       "is_updated": false
     },
     {
@@ -3857,7 +3857,7 @@
       "depth": 4,
       "content_length": 189675,
       "content_hash": "a758a67d2fe27e17",
-      "last_updated": "2025-11-28T23:29:54.734657",
+      "last_updated": "2025-12-21T18:59:20.937106",
       "is_updated": false
     },
     {
@@ -3875,7 +3875,7 @@
       "depth": 4,
       "content_length": 190257,
       "content_hash": "6b0712b6a8a1d44a",
-      "last_updated": "2025-11-28T23:29:54.749021",
+      "last_updated": "2025-12-21T18:59:20.950562",
       "is_updated": false
     },
     {
@@ -3893,7 +3893,7 @@
       "depth": 4,
       "content_length": 191172,
       "content_hash": "996c328ffe3a9b72",
-      "last_updated": "2025-11-28T23:29:54.760719",
+      "last_updated": "2025-12-21T18:59:20.962655",
       "is_updated": false
     },
     {
@@ -3911,7 +3911,7 @@
       "depth": 4,
       "content_length": 204963,
       "content_hash": "3be9e1e929ba99e1",
-      "last_updated": "2025-11-28T23:29:54.774073",
+      "last_updated": "2025-12-21T18:59:20.975354",
       "is_updated": false
     },
     {
@@ -3929,7 +3929,7 @@
       "depth": 4,
       "content_length": 192969,
       "content_hash": "3adb77e514fc1418",
-      "last_updated": "2025-11-28T23:29:54.788713",
+      "last_updated": "2025-12-21T18:59:20.987428",
       "is_updated": false
     },
     {
@@ -3947,7 +3947,7 @@
       "depth": 4,
       "content_length": 193595,
       "content_hash": "a70aea2709777f03",
-      "last_updated": "2025-11-28T23:29:54.800012",
+      "last_updated": "2025-12-21T18:59:21.001517",
       "is_updated": false
     },
     {
@@ -3965,7 +3965,7 @@
       "depth": 4,
       "content_length": 188982,
       "content_hash": "ddd09f914e35c9e1",
-      "last_updated": "2025-11-28T23:29:54.812794",
+      "last_updated": "2025-12-21T18:59:21.012873",
       "is_updated": false
     },
     {
@@ -3983,7 +3983,7 @@
       "depth": 4,
       "content_length": 188584,
       "content_hash": "38b69d2e602dce38",
-      "last_updated": "2025-11-28T23:29:54.825399",
+      "last_updated": "2025-12-21T18:59:21.026911",
       "is_updated": false
     },
     {
@@ -4001,7 +4001,7 @@
       "depth": 4,
       "content_length": 188623,
       "content_hash": "b6d1e5924cf2a4e2",
-      "last_updated": "2025-11-28T23:29:54.837476",
+      "last_updated": "2025-12-21T18:59:21.040386",
       "is_updated": false
     },
     {
@@ -4018,7 +4018,7 @@
       "depth": 3,
       "content_length": 192394,
       "content_hash": "63d72240710e1a69",
-      "last_updated": "2025-11-28T23:29:54.851394",
+      "last_updated": "2025-12-21T18:59:21.052122",
       "is_updated": false
     },
     {
@@ -4035,7 +4035,7 @@
       "depth": 3,
       "content_length": 189378,
       "content_hash": "3e570cd703bf6a13",
-      "last_updated": "2025-11-28T23:29:54.862418",
+      "last_updated": "2025-12-21T18:59:21.066038",
       "is_updated": false
     },
     {
@@ -4052,7 +4052,7 @@
       "depth": 3,
       "content_length": 191353,
       "content_hash": "f2f14f803b148549",
-      "last_updated": "2025-11-28T23:29:54.876737",
+      "last_updated": "2025-12-21T18:59:21.080726",
       "is_updated": false
     },
     {
@@ -4069,7 +4069,7 @@
       "depth": 3,
       "content_length": 188722,
       "content_hash": "9483b9feeb04dfd4",
-      "last_updated": "2025-11-28T23:29:54.893320",
+      "last_updated": "2025-12-21T18:59:21.095310",
       "is_updated": false
     },
     {
@@ -4086,7 +4086,7 @@
       "depth": 3,
       "content_length": 192121,
       "content_hash": "d33f39d0dc59cd04",
-      "last_updated": "2025-11-28T23:29:54.903006",
+      "last_updated": "2025-12-21T18:59:21.104946",
       "is_updated": false
     },
     {
@@ -4103,7 +4103,7 @@
       "depth": 3,
       "content_length": 192011,
       "content_hash": "71d3790067b50f51",
-      "last_updated": "2025-11-28T23:29:54.916350",
+      "last_updated": "2025-12-21T18:59:21.116404",
       "is_updated": false
     },
     {
@@ -4120,7 +4120,7 @@
       "depth": 3,
       "content_length": 189907,
       "content_hash": "075c7a48662c346d",
-      "last_updated": "2025-11-28T23:29:54.928691",
+      "last_updated": "2025-12-21T18:59:21.130511",
       "is_updated": false
     },
     {
@@ -4137,24 +4137,7 @@
       "depth": 3,
       "content_length": 189759,
       "content_hash": "ef29bc79d2a0fd4b",
-      "last_updated": "2025-11-28T23:29:54.946929",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_API_warehouse_api_updatewarehousestock",
-      "file_path": "data/raw/docs/b18ef658b0cbcd72.html.json",
-      "filename": "b18ef658b0cbcd72.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/API/warehouse/api_updatewarehousestock.html",
-      "title": "更新区域仓库存数量",
-      "breadcrumbs": [
-        "API 接口",
-        "区域仓库",
-        "更新区域仓库存数量"
-      ],
-      "depth": 3,
-      "content_length": 195360,
-      "content_hash": "b18ef658b0cbcd72",
-      "last_updated": "2025-11-28T23:29:54.960361",
+      "last_updated": "2025-12-21T18:59:21.156526",
       "is_updated": false
     },
     {
@@ -4171,7 +4154,24 @@
       "depth": 3,
       "content_length": 189562,
       "content_hash": "8501e5faff9604a6",
-      "last_updated": "2025-11-28T23:29:54.973287",
+      "last_updated": "2025-12-21T18:59:21.169494",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_API_warehouse_api_updatewarehousestock",
+      "file_path": "data/raw/docs/b18ef658b0cbcd72.html.json",
+      "filename": "b18ef658b0cbcd72.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/API/warehouse/api_updatewarehousestock.html",
+      "title": "更新区域仓库存数量",
+      "breadcrumbs": [
+        "API 接口",
+        "区域仓库",
+        "更新区域仓库存数量"
+      ],
+      "depth": 3,
+      "content_length": 195360,
+      "content_hash": "b18ef658b0cbcd72",
+      "last_updated": "2025-12-21T18:59:21.182763",
       "is_updated": false
     },
     {
@@ -4188,7 +4188,7 @@
       "depth": 3,
       "content_length": 194575,
       "content_hash": "b03aec45795d4954",
-      "last_updated": "2025-11-28T23:29:54.986672",
+      "last_updated": "2025-12-21T18:59:21.194814",
       "is_updated": false
     },
     {
@@ -4206,7 +4206,7 @@
       "depth": 4,
       "content_length": 189183,
       "content_hash": "ccf4950bf1855c79",
-      "last_updated": "2025-11-28T23:29:54.998768",
+      "last_updated": "2025-12-21T18:59:21.208155",
       "is_updated": false
     },
     {
@@ -4224,7 +4224,7 @@
       "depth": 4,
       "content_length": 188870,
       "content_hash": "7aab4a9f537a1325",
-      "last_updated": "2025-11-28T23:29:55.011376",
+      "last_updated": "2025-12-21T18:59:21.220449",
       "is_updated": false
     },
     {
@@ -4242,7 +4242,7 @@
       "depth": 4,
       "content_length": 192562,
       "content_hash": "ab50a7c5bc99e174",
-      "last_updated": "2025-11-28T23:29:55.024332",
+      "last_updated": "2025-12-21T18:59:21.233585",
       "is_updated": false
     },
     {
@@ -4260,7 +4260,7 @@
       "depth": 4,
       "content_length": 189729,
       "content_hash": "8c08baf1da498cba",
-      "last_updated": "2025-11-28T23:29:55.037546",
+      "last_updated": "2025-12-21T18:59:21.246395",
       "is_updated": false
     },
     {
@@ -4278,7 +4278,7 @@
       "depth": 4,
       "content_length": 189035,
       "content_hash": "d765b0d4c0d8d128",
-      "last_updated": "2025-11-28T23:29:55.050741",
+      "last_updated": "2025-12-21T18:59:21.258567",
       "is_updated": false
     },
     {
@@ -4296,7 +4296,7 @@
       "depth": 4,
       "content_length": 197021,
       "content_hash": "467fc8caa7f6e6fe",
-      "last_updated": "2025-11-28T23:29:55.064737",
+      "last_updated": "2025-12-21T18:59:21.271693",
       "is_updated": false
     },
     {
@@ -4314,7 +4314,7 @@
       "depth": 4,
       "content_length": 189473,
       "content_hash": "518063aa77545e41",
-      "last_updated": "2025-11-28T23:29:55.076643",
+      "last_updated": "2025-12-21T18:59:21.284790",
       "is_updated": false
     },
     {
@@ -4332,7 +4332,7 @@
       "depth": 4,
       "content_length": 200855,
       "content_hash": "02517424267d96ea",
-      "last_updated": "2025-11-28T23:29:55.088986",
+      "last_updated": "2025-12-21T18:59:21.298886",
       "is_updated": false
     },
     {
@@ -4350,7 +4350,7 @@
       "depth": 4,
       "content_length": 196039,
       "content_hash": "7c6d61b4cd53f375",
-      "last_updated": "2025-11-28T23:29:55.102184",
+      "last_updated": "2025-12-21T18:59:21.311015",
       "is_updated": false
     },
     {
@@ -4368,7 +4368,7 @@
       "depth": 4,
       "content_length": 193387,
       "content_hash": "9302a29a967f0898",
-      "last_updated": "2025-11-28T23:29:55.115923",
+      "last_updated": "2025-12-21T18:59:21.323863",
       "is_updated": false
     },
     {
@@ -4386,7 +4386,7 @@
       "depth": 4,
       "content_length": 196831,
       "content_hash": "69db6d7a2407da68",
-      "last_updated": "2025-11-28T23:29:55.127924",
+      "last_updated": "2025-12-21T18:59:21.337087",
       "is_updated": false
     },
     {
@@ -4403,7 +4403,7 @@
       "depth": 3,
       "content_length": 209147,
       "content_hash": "47c53a077b3c86f8",
-      "last_updated": "2025-11-28T23:29:55.140603",
+      "last_updated": "2025-12-21T18:59:21.349673",
       "is_updated": false
     },
     {
@@ -4420,7 +4420,7 @@
       "depth": 3,
       "content_length": 190898,
       "content_hash": "6d24f832f64837c9",
-      "last_updated": "2025-11-28T23:29:55.154377",
+      "last_updated": "2025-12-21T18:59:21.366864",
       "is_updated": false
     },
     {
@@ -4437,7 +4437,7 @@
       "depth": 3,
       "content_length": 188717,
       "content_hash": "23ab3b793673c5ea",
-      "last_updated": "2025-11-28T23:29:55.168136",
+      "last_updated": "2025-12-21T18:59:21.379910",
       "is_updated": false
     },
     {
@@ -4454,7 +4454,7 @@
       "depth": 3,
       "content_length": 188177,
       "content_hash": "678b4a996a681a83",
-      "last_updated": "2025-11-28T23:29:55.180845",
+      "last_updated": "2025-12-21T18:59:21.391843",
       "is_updated": false
     },
     {
@@ -4471,7 +4471,7 @@
       "depth": 3,
       "content_length": 207215,
       "content_hash": "81717375b56e57d4",
-      "last_updated": "2025-11-28T23:29:55.193546",
+      "last_updated": "2025-12-21T18:59:21.412349",
       "is_updated": false
     },
     {
@@ -4488,7 +4488,7 @@
       "depth": 3,
       "content_length": 210879,
       "content_hash": "aed32772d102d3d6",
-      "last_updated": "2025-11-28T23:29:55.206370",
+      "last_updated": "2025-12-21T18:59:21.424071",
       "is_updated": false
     },
     {
@@ -4505,7 +4505,7 @@
       "depth": 3,
       "content_length": 208745,
       "content_hash": "bcbe380246bf2559",
-      "last_updated": "2025-11-28T23:29:55.217908",
+      "last_updated": "2025-12-21T18:59:21.436622",
       "is_updated": false
     },
     {
@@ -4522,7 +4522,7 @@
       "depth": 3,
       "content_length": 210570,
       "content_hash": "fc7b046f7fbd1017",
-      "last_updated": "2025-11-28T23:29:55.230904",
+      "last_updated": "2025-12-21T18:59:21.450514",
       "is_updated": false
     },
     {
@@ -4540,7 +4540,7 @@
       "depth": 4,
       "content_length": 192457,
       "content_hash": "28e3c32b409ccf2a",
-      "last_updated": "2025-11-28T23:29:55.245689",
+      "last_updated": "2025-12-21T18:59:21.463564",
       "is_updated": false
     },
     {
@@ -4558,7 +4558,7 @@
       "depth": 4,
       "content_length": 190037,
       "content_hash": "cef5c0c82531c72f",
-      "last_updated": "2025-11-28T23:29:55.256552",
+      "last_updated": "2025-12-21T18:59:21.477468",
       "is_updated": false
     },
     {
@@ -4576,7 +4576,7 @@
       "depth": 4,
       "content_length": 187628,
       "content_hash": "01759205d496a6db",
-      "last_updated": "2025-11-28T23:29:55.268836",
+      "last_updated": "2025-12-21T18:59:21.490591",
       "is_updated": false
     },
     {
@@ -4594,7 +4594,7 @@
       "depth": 4,
       "content_length": 187805,
       "content_hash": "0fb6a41378143472",
-      "last_updated": "2025-11-28T23:29:55.281960",
+      "last_updated": "2025-12-21T18:59:21.503739",
       "is_updated": false
     },
     {
@@ -4612,7 +4612,7 @@
       "depth": 4,
       "content_length": 189365,
       "content_hash": "9215afa5b5592137",
-      "last_updated": "2025-11-28T23:29:55.293705",
+      "last_updated": "2025-12-21T18:59:21.515255",
       "is_updated": false
     },
     {
@@ -4630,7 +4630,7 @@
       "depth": 4,
       "content_length": 188386,
       "content_hash": "d18911ce609dd0c1",
-      "last_updated": "2025-11-28T23:29:55.306989",
+      "last_updated": "2025-12-21T18:59:21.529132",
       "is_updated": false
     },
     {
@@ -4648,7 +4648,7 @@
       "depth": 4,
       "content_length": 192410,
       "content_hash": "93f2773284a50fa4",
-      "last_updated": "2025-11-28T23:29:55.320354",
+      "last_updated": "2025-12-21T18:59:21.540711",
       "is_updated": false
     },
     {
@@ -4666,7 +4666,7 @@
       "depth": 4,
       "content_length": 191124,
       "content_hash": "77d22edcf12c14e7",
-      "last_updated": "2025-11-28T23:29:55.332523",
+      "last_updated": "2025-12-21T18:59:21.553623",
       "is_updated": false
     },
     {
@@ -4684,7 +4684,7 @@
       "depth": 4,
       "content_length": 190045,
       "content_hash": "0d89653dbb4e5304",
-      "last_updated": "2025-11-28T23:29:55.345390",
+      "last_updated": "2025-12-21T18:59:21.566280",
       "is_updated": false
     },
     {
@@ -4702,7 +4702,7 @@
       "depth": 4,
       "content_length": 234932,
       "content_hash": "4bffc61f7865ddb6",
-      "last_updated": "2025-11-28T23:29:55.357247",
+      "last_updated": "2025-12-21T18:59:21.578944",
       "is_updated": false
     },
     {
@@ -4720,7 +4720,7 @@
       "depth": 4,
       "content_length": 194673,
       "content_hash": "555aaf42dae653fc",
-      "last_updated": "2025-11-28T23:29:55.370488",
+      "last_updated": "2025-12-21T18:59:21.598128",
       "is_updated": false
     },
     {
@@ -4738,7 +4738,7 @@
       "depth": 4,
       "content_length": 199374,
       "content_hash": "4f48a6e22b6a97a6",
-      "last_updated": "2025-11-28T23:29:55.382620",
+      "last_updated": "2025-12-21T18:59:21.609770",
       "is_updated": false
     },
     {
@@ -4755,7 +4755,7 @@
       "depth": 3,
       "content_length": 190026,
       "content_hash": "ecef62a6c690b782",
-      "last_updated": "2025-11-28T23:29:55.395287",
+      "last_updated": "2025-12-21T18:59:21.622987",
       "is_updated": false
     },
     {
@@ -4772,7 +4772,7 @@
       "depth": 3,
       "content_length": 190167,
       "content_hash": "5b4415912a5a1b43",
-      "last_updated": "2025-11-28T23:29:55.408662",
+      "last_updated": "2025-12-21T18:59:21.636160",
       "is_updated": false
     },
     {
@@ -4789,7 +4789,7 @@
       "depth": 3,
       "content_length": 188415,
       "content_hash": "be347723a26346d6",
-      "last_updated": "2025-11-28T23:29:55.422012",
+      "last_updated": "2025-12-21T18:59:21.648608",
       "is_updated": false
     },
     {
@@ -4806,7 +4806,7 @@
       "depth": 3,
       "content_length": 192567,
       "content_hash": "f166c70715d9b5b4",
-      "last_updated": "2025-11-28T23:29:55.433364",
+      "last_updated": "2025-12-21T18:59:21.661976",
       "is_updated": false
     },
     {
@@ -4823,7 +4823,7 @@
       "depth": 3,
       "content_length": 189513,
       "content_hash": "82926dffd2c6aefb",
-      "last_updated": "2025-11-28T23:29:55.447437",
+      "last_updated": "2025-12-21T18:59:21.675856",
       "is_updated": false
     },
     {
@@ -4840,7 +4840,7 @@
       "depth": 3,
       "content_length": 192582,
       "content_hash": "399aef12ce1121a6",
-      "last_updated": "2025-11-28T23:29:55.460226",
+      "last_updated": "2025-12-21T18:59:21.687341",
       "is_updated": false
     },
     {
@@ -4857,7 +4857,7 @@
       "depth": 3,
       "content_length": 190605,
       "content_hash": "45dbb9a88aea510f",
-      "last_updated": "2025-11-28T23:29:55.474011",
+      "last_updated": "2025-12-21T18:59:21.701694",
       "is_updated": false
     },
     {
@@ -4874,7 +4874,7 @@
       "depth": 3,
       "content_length": 192149,
       "content_hash": "e70ae6e9f1ebeceb",
-      "last_updated": "2025-11-28T23:29:55.485191",
+      "last_updated": "2025-12-21T18:59:21.713094",
       "is_updated": false
     },
     {
@@ -4891,7 +4891,7 @@
       "depth": 3,
       "content_length": 189941,
       "content_hash": "9aebd02d4c9416ca",
-      "last_updated": "2025-11-28T23:29:55.497987",
+      "last_updated": "2025-12-21T18:59:21.726357",
       "is_updated": false
     },
     {
@@ -4908,7 +4908,7 @@
       "depth": 3,
       "content_length": 197050,
       "content_hash": "9c03a3b5bf6257e4",
-      "last_updated": "2025-11-28T23:29:55.511529",
+      "last_updated": "2025-12-21T18:59:21.740855",
       "is_updated": false
     },
     {
@@ -4925,7 +4925,7 @@
       "depth": 3,
       "content_length": 202402,
       "content_hash": "4d1b36b842bd2860",
-      "last_updated": "2025-11-28T23:29:55.524782",
+      "last_updated": "2025-12-21T18:59:21.752261",
       "is_updated": false
     },
     {
@@ -4942,7 +4942,7 @@
       "depth": 3,
       "content_length": 194612,
       "content_hash": "294593cee05ac240",
-      "last_updated": "2025-11-28T23:29:55.536066",
+      "last_updated": "2025-12-21T18:59:21.766131",
       "is_updated": false
     },
     {
@@ -4959,7 +4959,7 @@
       "depth": 3,
       "content_length": 189104,
       "content_hash": "14b24a4a54245420",
-      "last_updated": "2025-11-28T23:29:55.549737",
+      "last_updated": "2025-12-21T18:59:21.777478",
       "is_updated": false
     },
     {
@@ -4976,7 +4976,7 @@
       "depth": 3,
       "content_length": 190720,
       "content_hash": "c16642ec2acb1d68",
-      "last_updated": "2025-11-28T23:29:55.561929",
+      "last_updated": "2025-12-21T18:59:21.789654",
       "is_updated": false
     },
     {
@@ -4993,7 +4993,7 @@
       "depth": 3,
       "content_length": 191161,
       "content_hash": "e981a9399118409c",
-      "last_updated": "2025-11-28T23:29:55.575467",
+      "last_updated": "2025-12-21T18:59:21.804675",
       "is_updated": false
     },
     {
@@ -5010,7 +5010,7 @@
       "depth": 3,
       "content_length": 190278,
       "content_hash": "aab1b6ff81bd2475",
-      "last_updated": "2025-11-28T23:29:55.588406",
+      "last_updated": "2025-12-21T18:59:21.817813",
       "is_updated": false
     },
     {
@@ -5028,7 +5028,7 @@
       "depth": 4,
       "content_length": 192248,
       "content_hash": "3be20eb9f8a2e8c0",
-      "last_updated": "2025-11-28T23:29:55.599540",
+      "last_updated": "2025-12-21T18:59:21.830988",
       "is_updated": false
     },
     {
@@ -5046,7 +5046,7 @@
       "depth": 4,
       "content_length": 190660,
       "content_hash": "c492169a2f1c4ef1",
-      "last_updated": "2025-11-28T23:29:55.612856",
+      "last_updated": "2025-12-21T18:59:21.841318",
       "is_updated": false
     },
     {
@@ -5064,7 +5064,7 @@
       "depth": 4,
       "content_length": 190526,
       "content_hash": "813290bc6f894198",
-      "last_updated": "2025-11-28T23:29:55.625794",
+      "last_updated": "2025-12-21T18:59:21.855287",
       "is_updated": false
     },
     {
@@ -5082,7 +5082,7 @@
       "depth": 4,
       "content_length": 190572,
       "content_hash": "56c42b7cdad62de2",
-      "last_updated": "2025-11-28T23:29:55.639000",
+      "last_updated": "2025-12-21T18:59:21.869032",
       "is_updated": false
     },
     {
@@ -5100,7 +5100,7 @@
       "depth": 4,
       "content_length": 190841,
       "content_hash": "388ada06dab8cdd1",
-      "last_updated": "2025-11-28T23:29:55.651837",
+      "last_updated": "2025-12-21T18:59:21.881828",
       "is_updated": false
     },
     {
@@ -5118,7 +5118,7 @@
       "depth": 4,
       "content_length": 189028,
       "content_hash": "023c93ead5c29d36",
-      "last_updated": "2025-11-28T23:29:55.664480",
+      "last_updated": "2025-12-21T18:59:21.894407",
       "is_updated": false
     },
     {
@@ -5136,7 +5136,7 @@
       "depth": 4,
       "content_length": 189959,
       "content_hash": "d825f710d4ea0300",
-      "last_updated": "2025-11-28T23:29:55.677296",
+      "last_updated": "2025-12-21T18:59:21.908367",
       "is_updated": false
     },
     {
@@ -5154,7 +5154,7 @@
       "depth": 4,
       "content_length": 191684,
       "content_hash": "75537281585d911b",
-      "last_updated": "2025-11-28T23:29:55.690264",
+      "last_updated": "2025-12-21T18:59:21.919751",
       "is_updated": false
     },
     {
@@ -5172,7 +5172,7 @@
       "depth": 4,
       "content_length": 193576,
       "content_hash": "2f510cf29d0b14c0",
-      "last_updated": "2025-11-28T23:29:55.704607",
+      "last_updated": "2025-12-21T18:59:21.932584",
       "is_updated": false
     },
     {
@@ -5190,7 +5190,7 @@
       "depth": 4,
       "content_length": 188630,
       "content_hash": "f41c23cf9910c4e5",
-      "last_updated": "2025-11-28T23:29:55.717097",
+      "last_updated": "2025-12-21T18:59:21.946019",
       "is_updated": false
     },
     {
@@ -5207,7 +5207,7 @@
       "depth": 3,
       "content_length": 184596,
       "content_hash": "56d103ec46b3ddb3",
-      "last_updated": "2025-11-28T23:29:55.730492",
+      "last_updated": "2025-12-21T18:59:21.958612",
       "is_updated": false
     },
     {
@@ -5224,7 +5224,7 @@
       "depth": 3,
       "content_length": 180788,
       "content_hash": "52c09624cb5f4813",
-      "last_updated": "2025-11-28T23:29:55.743246",
+      "last_updated": "2025-12-21T18:59:21.972127",
       "is_updated": false
     },
     {
@@ -5241,7 +5241,7 @@
       "depth": 3,
       "content_length": 180261,
       "content_hash": "53ccf40a59a8eeb2",
-      "last_updated": "2025-11-28T23:29:55.761592",
+      "last_updated": "2025-12-21T18:59:21.984071",
       "is_updated": false
     },
     {
@@ -5258,7 +5258,7 @@
       "depth": 3,
       "content_length": 180382,
       "content_hash": "f05371c9d9ee9c4d",
-      "last_updated": "2025-11-28T23:29:55.773626",
+      "last_updated": "2025-12-21T18:59:21.998640",
       "is_updated": false
     },
     {
@@ -5275,7 +5275,7 @@
       "depth": 3,
       "content_length": 181571,
       "content_hash": "5cd5d467859f3abf",
-      "last_updated": "2025-11-28T23:29:55.800147",
+      "last_updated": "2025-12-21T18:59:22.013010",
       "is_updated": false
     },
     {
@@ -5292,7 +5292,7 @@
       "depth": 3,
       "content_length": 181191,
       "content_hash": "ce78fb92c474a837",
-      "last_updated": "2025-11-28T23:29:55.816676",
+      "last_updated": "2025-12-21T18:59:22.024038",
       "is_updated": false
     },
     {
@@ -5309,7 +5309,7 @@
       "depth": 3,
       "content_length": 181199,
       "content_hash": "b1bf630e0075fee9",
-      "last_updated": "2025-11-28T23:29:55.828904",
+      "last_updated": "2025-12-21T18:59:22.036810",
       "is_updated": false
     },
     {
@@ -5326,7 +5326,7 @@
       "depth": 3,
       "content_length": 181597,
       "content_hash": "2d699f161af0e1dd",
-      "last_updated": "2025-11-28T23:29:55.841122",
+      "last_updated": "2025-12-21T18:59:22.051192",
       "is_updated": false
     },
     {
@@ -5343,7 +5343,7 @@
       "depth": 3,
       "content_length": 181167,
       "content_hash": "4e4effcf4f70dad5",
-      "last_updated": "2025-11-28T23:29:55.853814",
+      "last_updated": "2025-12-21T18:59:22.061314",
       "is_updated": false
     },
     {
@@ -5360,7 +5360,7 @@
       "depth": 3,
       "content_length": 181270,
       "content_hash": "ba32575f92b61621",
-      "last_updated": "2025-11-28T23:29:55.880375",
+      "last_updated": "2025-12-21T18:59:22.075553",
       "is_updated": false
     },
     {
@@ -5377,7 +5377,7 @@
       "depth": 3,
       "content_length": 181376,
       "content_hash": "9c9f1b41c16be7fd",
-      "last_updated": "2025-11-28T23:29:55.898506",
+      "last_updated": "2025-12-21T18:59:22.088457",
       "is_updated": false
     },
     {
@@ -5394,7 +5394,7 @@
       "depth": 3,
       "content_length": 181185,
       "content_hash": "18e46732b8e76eef",
-      "last_updated": "2025-11-28T23:29:55.910458",
+      "last_updated": "2025-12-21T18:59:22.100459",
       "is_updated": false
     },
     {
@@ -5411,7 +5411,7 @@
       "depth": 3,
       "content_length": 181373,
       "content_hash": "43ded5bc988b6f43",
-      "last_updated": "2025-11-28T23:29:55.923819",
+      "last_updated": "2025-12-21T18:59:22.120887",
       "is_updated": false
     },
     {
@@ -5428,7 +5428,7 @@
       "depth": 3,
       "content_length": 181284,
       "content_hash": "f4816221117e98d0",
-      "last_updated": "2025-11-28T23:29:55.937009",
+      "last_updated": "2025-12-21T18:59:22.132528",
       "is_updated": false
     },
     {
@@ -5445,7 +5445,7 @@
       "depth": 3,
       "content_length": 181282,
       "content_hash": "df0b8a3107e9c4db",
-      "last_updated": "2025-11-28T23:29:55.948790",
+      "last_updated": "2025-12-21T18:59:22.146098",
       "is_updated": false
     },
     {
@@ -5462,7 +5462,7 @@
       "depth": 3,
       "content_length": 182362,
       "content_hash": "21bd198655f7fa6e",
-      "last_updated": "2025-11-28T23:29:55.963003",
+      "last_updated": "2025-12-21T18:59:22.159639",
       "is_updated": false
     },
     {
@@ -5479,7 +5479,7 @@
       "depth": 3,
       "content_length": 180713,
       "content_hash": "9c69d2a4873e8ce3",
-      "last_updated": "2025-11-28T23:29:55.975300",
+      "last_updated": "2025-12-21T18:59:22.171968",
       "is_updated": false
     },
     {
@@ -5496,7 +5496,7 @@
       "depth": 3,
       "content_length": 180805,
       "content_hash": "7e56441f3376e7eb",
-      "last_updated": "2025-11-28T23:29:55.988054",
+      "last_updated": "2025-12-21T18:59:22.186193",
       "is_updated": false
     },
     {
@@ -5513,7 +5513,7 @@
       "depth": 3,
       "content_length": 180955,
       "content_hash": "5e1783548733b2ff",
-      "last_updated": "2025-11-28T23:29:56.000946",
+      "last_updated": "2025-12-21T18:59:22.198438",
       "is_updated": false
     },
     {
@@ -5530,7 +5530,7 @@
       "depth": 3,
       "content_length": 181383,
       "content_hash": "18b53ee7faf37f71",
-      "last_updated": "2025-11-28T23:29:56.013072",
+      "last_updated": "2025-12-21T18:59:22.211040",
       "is_updated": false
     },
     {
@@ -5547,7 +5547,7 @@
       "depth": 3,
       "content_length": 181026,
       "content_hash": "efe313c145503083",
-      "last_updated": "2025-11-28T23:29:56.026661",
+      "last_updated": "2025-12-21T18:59:22.224786",
       "is_updated": false
     },
     {
@@ -5564,7 +5564,7 @@
       "depth": 3,
       "content_length": 181034,
       "content_hash": "e6f36cad6dfc6983",
-      "last_updated": "2025-11-28T23:29:56.039358",
+      "last_updated": "2025-12-21T18:59:22.237831",
       "is_updated": false
     },
     {
@@ -5581,7 +5581,7 @@
       "depth": 3,
       "content_length": 181124,
       "content_hash": "2b0fc1d61d76fd79",
-      "last_updated": "2025-11-28T23:29:56.052410",
+      "last_updated": "2025-12-21T18:59:22.251380",
       "is_updated": false
     },
     {
@@ -5598,7 +5598,7 @@
       "depth": 3,
       "content_length": 181192,
       "content_hash": "51fd91cc5ba9c6b9",
-      "last_updated": "2025-11-28T23:29:56.065035",
+      "last_updated": "2025-12-21T18:59:22.264573",
       "is_updated": false
     },
     {
@@ -5615,7 +5615,7 @@
       "depth": 3,
       "content_length": 181134,
       "content_hash": "d528337938769174",
-      "last_updated": "2025-11-28T23:29:56.077695",
+      "last_updated": "2025-12-21T18:59:22.277760",
       "is_updated": false
     },
     {
@@ -5632,7 +5632,7 @@
       "depth": 3,
       "content_length": 181379,
       "content_hash": "0720c2becdc98f8e",
-      "last_updated": "2025-11-28T23:29:56.090979",
+      "last_updated": "2025-12-21T18:59:22.291366",
       "is_updated": false
     },
     {
@@ -5649,7 +5649,7 @@
       "depth": 3,
       "content_length": 181662,
       "content_hash": "3aa334a3d961754f",
-      "last_updated": "2025-11-28T23:29:56.104609",
+      "last_updated": "2025-12-21T18:59:22.302426",
       "is_updated": false
     },
     {
@@ -5666,7 +5666,7 @@
       "depth": 3,
       "content_length": 181642,
       "content_hash": "6182e25478d95e77",
-      "last_updated": "2025-11-28T23:29:56.117448",
+      "last_updated": "2025-12-21T18:59:22.314792",
       "is_updated": false
     },
     {
@@ -5683,7 +5683,7 @@
       "depth": 3,
       "content_length": 185002,
       "content_hash": "0f8a6d92b6e9b56f",
-      "last_updated": "2025-11-28T23:29:56.130282",
+      "last_updated": "2025-12-21T18:59:22.329589",
       "is_updated": false
     },
     {
@@ -5700,7 +5700,7 @@
       "depth": 3,
       "content_length": 183620,
       "content_hash": "c5ebdfe8a13426ec",
-      "last_updated": "2025-11-28T23:29:56.142949",
+      "last_updated": "2025-12-21T18:59:22.340655",
       "is_updated": false
     },
     {
@@ -5717,7 +5717,7 @@
       "depth": 3,
       "content_length": 194603,
       "content_hash": "82097b8cb0cce12a",
-      "last_updated": "2025-11-28T23:29:56.155609",
+      "last_updated": "2025-12-21T18:59:22.354986",
       "is_updated": false
     },
     {
@@ -5734,7 +5734,7 @@
       "depth": 3,
       "content_length": 177910,
       "content_hash": "6a8e1a96233f9393",
-      "last_updated": "2025-11-28T23:29:56.168858",
+      "last_updated": "2025-12-21T18:59:22.366442",
       "is_updated": false
     },
     {
@@ -5751,7 +5751,7 @@
       "depth": 3,
       "content_length": 183540,
       "content_hash": "a50445e955da2e72",
-      "last_updated": "2025-11-28T23:29:56.181645",
+      "last_updated": "2025-12-21T18:59:22.382001",
       "is_updated": false
     },
     {
@@ -5768,7 +5768,7 @@
       "depth": 3,
       "content_length": 182279,
       "content_hash": "fdfca4178934b41a",
-      "last_updated": "2025-11-28T23:29:56.193787",
+      "last_updated": "2025-12-21T18:59:22.394678",
       "is_updated": false
     },
     {
@@ -5785,7 +5785,7 @@
       "depth": 3,
       "content_length": 180629,
       "content_hash": "0329b1c476c26434",
-      "last_updated": "2025-11-28T23:29:56.206691",
+      "last_updated": "2025-12-21T18:59:22.408121",
       "is_updated": false
     },
     {
@@ -5802,7 +5802,7 @@
       "depth": 3,
       "content_length": 180912,
       "content_hash": "fb34b264a18673c5",
-      "last_updated": "2025-11-28T23:29:56.219640",
+      "last_updated": "2025-12-21T18:59:22.421629",
       "is_updated": false
     },
     {
@@ -5819,7 +5819,7 @@
       "depth": 3,
       "content_length": 182781,
       "content_hash": "41fb058a0b4733c1",
-      "last_updated": "2025-11-28T23:29:56.233851",
+      "last_updated": "2025-12-21T18:59:22.432756",
       "is_updated": false
     },
     {
@@ -5836,7 +5836,7 @@
       "depth": 3,
       "content_length": 182366,
       "content_hash": "fe45bab5c2ebd952",
-      "last_updated": "2025-11-28T23:29:56.245391",
+      "last_updated": "2025-12-21T18:59:22.447859",
       "is_updated": false
     },
     {
@@ -5853,7 +5853,7 @@
       "depth": 3,
       "content_length": 181538,
       "content_hash": "15b366364bc7b392",
-      "last_updated": "2025-11-28T23:29:56.258085",
+      "last_updated": "2025-12-21T18:59:22.461235",
       "is_updated": false
     },
     {
@@ -5870,7 +5870,7 @@
       "depth": 3,
       "content_length": 187705,
       "content_hash": "4851a9851c402340",
-      "last_updated": "2025-11-28T23:29:56.271971",
+      "last_updated": "2025-12-21T18:59:22.474876",
       "is_updated": false
     },
     {
@@ -5887,7 +5887,7 @@
       "depth": 3,
       "content_length": 183189,
       "content_hash": "cca802d82a2915a6",
-      "last_updated": "2025-11-28T23:29:56.283417",
+      "last_updated": "2025-12-21T18:59:22.487774",
       "is_updated": false
     },
     {
@@ -5904,7 +5904,7 @@
       "depth": 3,
       "content_length": 181615,
       "content_hash": "13a2f576a0740e3a",
-      "last_updated": "2025-11-28T23:29:56.297865",
+      "last_updated": "2025-12-21T18:59:22.499783",
       "is_updated": false
     },
     {
@@ -5920,7 +5920,7 @@
       "depth": 2,
       "content_length": 178943,
       "content_hash": "12fa25c8ed8756e6",
-      "last_updated": "2025-11-28T23:29:56.311600",
+      "last_updated": "2025-12-21T18:59:22.518224",
       "is_updated": false
     },
     {
@@ -5936,7 +5936,7 @@
       "depth": 2,
       "content_length": 179739,
       "content_hash": "fb3ef4722874d49a",
-      "last_updated": "2025-11-28T23:29:56.323877",
+      "last_updated": "2025-12-21T18:59:22.532494",
       "is_updated": false
     },
     {
@@ -5952,7 +5952,7 @@
       "depth": 2,
       "content_length": 179524,
       "content_hash": "de4c237b275c79e2",
-      "last_updated": "2025-11-28T23:29:56.336352",
+      "last_updated": "2025-12-21T18:59:22.543459",
       "is_updated": false
     },
     {
@@ -5969,7 +5969,7 @@
       "depth": 3,
       "content_length": 178035,
       "content_hash": "708baece07021d9a",
-      "last_updated": "2025-11-28T23:29:56.349510",
+      "last_updated": "2025-12-21T18:59:22.556768",
       "is_updated": false
     },
     {
@@ -5986,7 +5986,7 @@
       "depth": 3,
       "content_length": 178002,
       "content_hash": "4879576a6976b4ef",
-      "last_updated": "2025-11-28T23:29:56.362715",
+      "last_updated": "2025-12-21T18:59:22.571227",
       "is_updated": false
     },
     {
@@ -6003,7 +6003,7 @@
       "depth": 3,
       "content_length": 177957,
       "content_hash": "ff79929cb4fdc107",
-      "last_updated": "2025-11-28T23:29:56.374493",
+      "last_updated": "2025-12-21T18:59:22.584001",
       "is_updated": false
     },
     {
@@ -6020,7 +6020,7 @@
       "depth": 3,
       "content_length": 177957,
       "content_hash": "ccf30dc13582b006",
-      "last_updated": "2025-11-28T23:29:56.387721",
+      "last_updated": "2025-12-21T18:59:22.597832",
       "is_updated": false
     },
     {
@@ -6037,7 +6037,7 @@
       "depth": 3,
       "content_length": 177957,
       "content_hash": "18d9033b8fd0b01a",
-      "last_updated": "2025-11-28T23:29:56.399751",
+      "last_updated": "2025-12-21T18:59:22.611053",
       "is_updated": false
     },
     {
@@ -6054,7 +6054,7 @@
       "depth": 3,
       "content_length": 177975,
       "content_hash": "176bbf48412e49c4",
-      "last_updated": "2025-11-28T23:29:56.412335",
+      "last_updated": "2025-12-21T18:59:22.623707",
       "is_updated": false
     },
     {
@@ -6071,7 +6071,7 @@
       "depth": 3,
       "content_length": 178080,
       "content_hash": "91319b2628f0e9c5",
-      "last_updated": "2025-11-28T23:29:56.425785",
+      "last_updated": "2025-12-21T18:59:22.642230",
       "is_updated": false
     },
     {
@@ -6088,7 +6088,7 @@
       "depth": 3,
       "content_length": 178074,
       "content_hash": "d6c5e90c4ae439c5",
-      "last_updated": "2025-11-28T23:29:56.439297",
+      "last_updated": "2025-12-21T18:59:22.655768",
       "is_updated": false
     },
     {
@@ -6105,7 +6105,7 @@
       "depth": 3,
       "content_length": 178084,
       "content_hash": "8956e0d0f7809e3b",
-      "last_updated": "2025-11-28T23:29:56.451081",
+      "last_updated": "2025-12-21T18:59:22.668306",
       "is_updated": false
     },
     {
@@ -6122,7 +6122,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "31c9dad07740c2f7",
-      "last_updated": "2025-11-28T23:29:56.462432",
+      "last_updated": "2025-12-21T18:59:22.682471",
       "is_updated": false
     },
     {
@@ -6139,7 +6139,7 @@
       "depth": 3,
       "content_length": 178281,
       "content_hash": "3b30cc810bc4cc32",
-      "last_updated": "2025-11-28T23:29:56.474813",
+      "last_updated": "2025-12-21T18:59:22.693651",
       "is_updated": false
     },
     {
@@ -6156,7 +6156,7 @@
       "depth": 3,
       "content_length": 178331,
       "content_hash": "17ab9a4c32d8add7",
-      "last_updated": "2025-11-28T23:29:56.491524",
+      "last_updated": "2025-12-21T18:59:22.707465",
       "is_updated": false
     },
     {
@@ -6173,7 +6173,7 @@
       "depth": 3,
       "content_length": 178107,
       "content_hash": "d1a56db3c6903673",
-      "last_updated": "2025-11-28T23:29:56.499614",
+      "last_updated": "2025-12-21T18:59:22.719756",
       "is_updated": false
     },
     {
@@ -6190,7 +6190,7 @@
       "depth": 3,
       "content_length": 178271,
       "content_hash": "d98d325e61235eee",
-      "last_updated": "2025-11-28T23:29:56.512145",
+      "last_updated": "2025-12-21T18:59:22.732714",
       "is_updated": false
     },
     {
@@ -6207,7 +6207,7 @@
       "depth": 3,
       "content_length": 178119,
       "content_hash": "4b21d2940388cf1b",
-      "last_updated": "2025-11-28T23:29:56.525873",
+      "last_updated": "2025-12-21T18:59:22.746250",
       "is_updated": false
     },
     {
@@ -6224,7 +6224,7 @@
       "depth": 3,
       "content_length": 178338,
       "content_hash": "689dceff73ba0bba",
-      "last_updated": "2025-11-28T23:29:56.537976",
+      "last_updated": "2025-12-21T18:59:22.758235",
       "is_updated": false
     },
     {
@@ -6241,7 +6241,7 @@
       "depth": 3,
       "content_length": 178419,
       "content_hash": "f75f32fee87f4b00",
-      "last_updated": "2025-11-28T23:29:56.555330",
+      "last_updated": "2025-12-21T18:59:22.771069",
       "is_updated": false
     },
     {
@@ -6258,7 +6258,7 @@
       "depth": 3,
       "content_length": 178055,
       "content_hash": "c65a1431d90ca3a3",
-      "last_updated": "2025-11-28T23:29:56.568544",
+      "last_updated": "2025-12-21T18:59:22.784095",
       "is_updated": false
     },
     {
@@ -6275,7 +6275,7 @@
       "depth": 3,
       "content_length": 178228,
       "content_hash": "935af67b338be984",
-      "last_updated": "2025-11-28T23:29:56.580597",
+      "last_updated": "2025-12-21T18:59:22.797361",
       "is_updated": false
     },
     {
@@ -6292,7 +6292,7 @@
       "depth": 3,
       "content_length": 178117,
       "content_hash": "09f0ad85fbb704d7",
-      "last_updated": "2025-11-28T23:29:56.593203",
+      "last_updated": "2025-12-21T18:59:22.810264",
       "is_updated": false
     },
     {
@@ -6309,7 +6309,7 @@
       "depth": 3,
       "content_length": 178081,
       "content_hash": "4a5c5d246c320731",
-      "last_updated": "2025-11-28T23:29:56.605932",
+      "last_updated": "2025-12-21T18:59:22.824738",
       "is_updated": false
     },
     {
@@ -6326,7 +6326,7 @@
       "depth": 3,
       "content_length": 178165,
       "content_hash": "1b22bf5885506a99",
-      "last_updated": "2025-11-28T23:29:56.619533",
+      "last_updated": "2025-12-21T18:59:22.838604",
       "is_updated": false
     },
     {
@@ -6343,7 +6343,7 @@
       "depth": 3,
       "content_length": 178275,
       "content_hash": "d1897bb13efbf6bf",
-      "last_updated": "2025-11-28T23:29:56.631879",
+      "last_updated": "2025-12-21T18:59:22.850964",
       "is_updated": false
     },
     {
@@ -6360,7 +6360,7 @@
       "depth": 3,
       "content_length": 178097,
       "content_hash": "eca1debef568c514",
-      "last_updated": "2025-11-28T23:29:56.644832",
+      "last_updated": "2025-12-21T18:59:22.866297",
       "is_updated": false
     },
     {
@@ -6377,7 +6377,7 @@
       "depth": 3,
       "content_length": 178138,
       "content_hash": "fc621e60ce80e5ca",
-      "last_updated": "2025-11-28T23:29:56.657574",
+      "last_updated": "2025-12-21T18:59:22.880580",
       "is_updated": false
     },
     {
@@ -6394,7 +6394,7 @@
       "depth": 3,
       "content_length": 178068,
       "content_hash": "e9d97a10b1950cd0",
-      "last_updated": "2025-11-28T23:29:56.669423",
+      "last_updated": "2025-12-21T18:59:22.891963",
       "is_updated": false
     },
     {
@@ -6411,7 +6411,7 @@
       "depth": 3,
       "content_length": 178060,
       "content_hash": "e3ff5b1d50d87bc9",
-      "last_updated": "2025-11-28T23:29:56.683338",
+      "last_updated": "2025-12-21T18:59:22.905462",
       "is_updated": false
     },
     {
@@ -6428,7 +6428,7 @@
       "depth": 3,
       "content_length": 178105,
       "content_hash": "e2b3d2c18e8a51ac",
-      "last_updated": "2025-11-28T23:29:56.695127",
+      "last_updated": "2025-12-21T18:59:22.918215",
       "is_updated": false
     },
     {
@@ -6445,7 +6445,7 @@
       "depth": 3,
       "content_length": 178490,
       "content_hash": "08e03e71812aa1f1",
-      "last_updated": "2025-11-28T23:29:56.708085",
+      "last_updated": "2025-12-21T18:59:22.930608",
       "is_updated": false
     },
     {
@@ -6462,7 +6462,7 @@
       "depth": 3,
       "content_length": 178415,
       "content_hash": "f0835610bfa7de5c",
-      "last_updated": "2025-11-28T23:29:56.721143",
+      "last_updated": "2025-12-21T18:59:22.943859",
       "is_updated": false
     },
     {
@@ -6479,7 +6479,7 @@
       "depth": 3,
       "content_length": 178349,
       "content_hash": "b8561a521147d2ca",
-      "last_updated": "2025-11-28T23:29:56.735005",
+      "last_updated": "2025-12-21T18:59:22.957736",
       "is_updated": false
     },
     {
@@ -6496,7 +6496,7 @@
       "depth": 3,
       "content_length": 178335,
       "content_hash": "161e71cd34fa4042",
-      "last_updated": "2025-11-28T23:29:56.746311",
+      "last_updated": "2025-12-21T18:59:22.971291",
       "is_updated": false
     },
     {
@@ -6513,7 +6513,7 @@
       "depth": 3,
       "content_length": 178006,
       "content_hash": "ab929dd9b630c3cf",
-      "last_updated": "2025-11-28T23:29:56.759283",
+      "last_updated": "2025-12-21T18:59:22.983659",
       "is_updated": false
     },
     {
@@ -6530,7 +6530,7 @@
       "depth": 3,
       "content_length": 178068,
       "content_hash": "725cb638fba0c445",
-      "last_updated": "2025-11-28T23:29:56.773319",
+      "last_updated": "2025-12-21T18:59:22.996572",
       "is_updated": false
     },
     {
@@ -6547,7 +6547,7 @@
       "depth": 3,
       "content_length": 178035,
       "content_hash": "b273c7cf283b4373",
-      "last_updated": "2025-11-28T23:29:56.786302",
+      "last_updated": "2025-12-21T18:59:23.009856",
       "is_updated": false
     },
     {
@@ -6564,7 +6564,7 @@
       "depth": 3,
       "content_length": 178404,
       "content_hash": "2137391b173e9115",
-      "last_updated": "2025-11-28T23:29:56.797527",
+      "last_updated": "2025-12-21T18:59:23.024038",
       "is_updated": false
     },
     {
@@ -6581,7 +6581,7 @@
       "depth": 3,
       "content_length": 178055,
       "content_hash": "fa3852293b368570",
-      "last_updated": "2025-11-28T23:29:56.810119",
+      "last_updated": "2025-12-21T18:59:23.035444",
       "is_updated": false
     },
     {
@@ -6598,7 +6598,7 @@
       "depth": 3,
       "content_length": 178005,
       "content_hash": "0d9cf1256a508a9b",
-      "last_updated": "2025-11-28T23:29:56.823004",
+      "last_updated": "2025-12-21T18:59:23.050122",
       "is_updated": false
     },
     {
@@ -6615,7 +6615,7 @@
       "depth": 3,
       "content_length": 178001,
       "content_hash": "7c4a43146c256289",
-      "last_updated": "2025-11-28T23:29:56.835841",
+      "last_updated": "2025-12-21T18:59:23.062051",
       "is_updated": false
     },
     {
@@ -6632,7 +6632,7 @@
       "depth": 3,
       "content_length": 178253,
       "content_hash": "c43a9d70485b4503",
-      "last_updated": "2025-11-28T23:29:56.848977",
+      "last_updated": "2025-12-21T18:59:23.074522",
       "is_updated": false
     },
     {
@@ -6649,7 +6649,7 @@
       "depth": 3,
       "content_length": 178053,
       "content_hash": "e71438b41fabeb33",
-      "last_updated": "2025-11-28T23:29:56.862275",
+      "last_updated": "2025-12-21T18:59:23.088221",
       "is_updated": false
     },
     {
@@ -6666,7 +6666,7 @@
       "depth": 3,
       "content_length": 178136,
       "content_hash": "935e0baf5a7b38bc",
-      "last_updated": "2025-11-28T23:29:56.874024",
+      "last_updated": "2025-12-21T18:59:23.101990",
       "is_updated": false
     },
     {
@@ -6683,7 +6683,7 @@
       "depth": 3,
       "content_length": 178091,
       "content_hash": "c7903dc1e19cc0b9",
-      "last_updated": "2025-11-28T23:29:56.891253",
+      "last_updated": "2025-12-21T18:59:23.113921",
       "is_updated": false
     },
     {
@@ -6700,7 +6700,7 @@
       "depth": 3,
       "content_length": 178019,
       "content_hash": "966611c36eab65f4",
-      "last_updated": "2025-11-28T23:29:56.904239",
+      "last_updated": "2025-12-21T18:59:23.126883",
       "is_updated": false
     },
     {
@@ -6717,7 +6717,7 @@
       "depth": 3,
       "content_length": 178049,
       "content_hash": "ec7dd96eaacf4ede",
-      "last_updated": "2025-11-28T23:29:56.916951",
+      "last_updated": "2025-12-21T18:59:23.139950",
       "is_updated": false
     },
     {
@@ -6734,7 +6734,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "c0d796a7b216bdfe",
-      "last_updated": "2025-11-28T23:29:56.930113",
+      "last_updated": "2025-12-21T18:59:23.152877",
       "is_updated": false
     },
     {
@@ -6751,7 +6751,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "1b44c26492d81b18",
-      "last_updated": "2025-11-28T23:29:56.947759",
+      "last_updated": "2025-12-21T18:59:23.166620",
       "is_updated": false
     },
     {
@@ -6768,7 +6768,7 @@
       "depth": 3,
       "content_length": 177916,
       "content_hash": "35e9f98f99878924",
-      "last_updated": "2025-11-28T23:29:56.957142",
+      "last_updated": "2025-12-21T18:59:23.177195",
       "is_updated": false
     },
     {
@@ -6785,7 +6785,7 @@
       "depth": 3,
       "content_length": 177916,
       "content_hash": "ea268dfecc0fd695",
-      "last_updated": "2025-11-28T23:29:56.969562",
+      "last_updated": "2025-12-21T18:59:23.191768",
       "is_updated": false
     },
     {
@@ -6802,7 +6802,7 @@
       "depth": 3,
       "content_length": 177943,
       "content_hash": "629bd3fddd8a73cb",
-      "last_updated": "2025-11-28T23:29:56.981788",
+      "last_updated": "2025-12-21T18:59:23.213612",
       "is_updated": false
     },
     {
@@ -6819,7 +6819,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "ce8c8deab05597f0",
-      "last_updated": "2025-11-28T23:29:57.009748",
+      "last_updated": "2025-12-21T18:59:23.226348",
       "is_updated": false
     },
     {
@@ -6836,7 +6836,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "079c7aa0fe3b3ed9",
-      "last_updated": "2025-11-28T23:29:57.021953",
+      "last_updated": "2025-12-21T18:59:23.240524",
       "is_updated": false
     },
     {
@@ -6853,7 +6853,7 @@
       "depth": 3,
       "content_length": 177934,
       "content_hash": "20fdb41ff397ca71",
-      "last_updated": "2025-11-28T23:29:57.035700",
+      "last_updated": "2025-12-21T18:59:23.252170",
       "is_updated": false
     },
     {
@@ -6870,7 +6870,7 @@
       "depth": 3,
       "content_length": 177981,
       "content_hash": "a2d0c1b0b189c28f",
-      "last_updated": "2025-11-28T23:29:57.048562",
+      "last_updated": "2025-12-21T18:59:23.265672",
       "is_updated": false
     },
     {
@@ -6887,7 +6887,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "2b3b97311546c8b1",
-      "last_updated": "2025-11-28T23:29:57.061844",
+      "last_updated": "2025-12-21T18:59:23.278155",
       "is_updated": false
     },
     {
@@ -6904,7 +6904,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "3529b22fa8c78268",
-      "last_updated": "2025-11-28T23:29:57.075515",
+      "last_updated": "2025-12-21T18:59:23.292622",
       "is_updated": false
     },
     {
@@ -6921,7 +6921,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "5d0496e03b8d65f6",
-      "last_updated": "2025-11-28T23:29:57.087821",
+      "last_updated": "2025-12-21T18:59:23.304205",
       "is_updated": false
     },
     {
@@ -6938,7 +6938,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "42efa369f7c5f2d0",
-      "last_updated": "2025-11-28T23:29:57.102147",
+      "last_updated": "2025-12-21T18:59:23.317298",
       "is_updated": false
     },
     {
@@ -6955,7 +6955,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "caba3cdf666d8fd6",
-      "last_updated": "2025-11-28T23:29:57.113789",
+      "last_updated": "2025-12-21T18:59:23.329601",
       "is_updated": false
     },
     {
@@ -6972,7 +6972,7 @@
       "depth": 3,
       "content_length": 177862,
       "content_hash": "b94439c0f93fab55",
-      "last_updated": "2025-11-28T23:29:57.126785",
+      "last_updated": "2025-12-21T18:59:23.342920",
       "is_updated": false
     },
     {
@@ -6989,7 +6989,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "f9185d8d8c5df7af",
-      "last_updated": "2025-11-28T23:29:57.140548",
+      "last_updated": "2025-12-21T18:59:23.355108",
       "is_updated": false
     },
     {
@@ -7006,7 +7006,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "60fd7992a74889ea",
-      "last_updated": "2025-11-28T23:29:57.153463",
+      "last_updated": "2025-12-21T18:59:23.369303",
       "is_updated": false
     },
     {
@@ -7023,7 +7023,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "f2b5d050784da2e8",
-      "last_updated": "2025-11-28T23:29:57.166359",
+      "last_updated": "2025-12-21T18:59:23.381476",
       "is_updated": false
     },
     {
@@ -7040,7 +7040,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "ff8ae1d9332ba976",
-      "last_updated": "2025-11-28T23:29:57.179912",
+      "last_updated": "2025-12-21T18:59:23.393764",
       "is_updated": false
     },
     {
@@ -7057,7 +7057,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "22dbbb5c4dc4c296",
-      "last_updated": "2025-11-28T23:29:57.191495",
+      "last_updated": "2025-12-21T18:59:23.408905",
       "is_updated": false
     },
     {
@@ -7074,7 +7074,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "8a178f70099db7d3",
-      "last_updated": "2025-11-28T23:29:57.204973",
+      "last_updated": "2025-12-21T18:59:23.421863",
       "is_updated": false
     },
     {
@@ -7091,7 +7091,7 @@
       "depth": 3,
       "content_length": 178101,
       "content_hash": "b9c6d89922d5ac8f",
-      "last_updated": "2025-11-28T23:29:57.217236",
+      "last_updated": "2025-12-21T18:59:23.434516",
       "is_updated": false
     },
     {
@@ -7108,7 +7108,7 @@
       "depth": 3,
       "content_length": 177925,
       "content_hash": "7509dd6a7b338dfa",
-      "last_updated": "2025-11-28T23:29:57.230123",
+      "last_updated": "2025-12-21T18:59:23.448334",
       "is_updated": false
     },
     {
@@ -7125,7 +7125,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "730ea5b336a0f029",
-      "last_updated": "2025-11-28T23:29:57.244191",
+      "last_updated": "2025-12-21T18:59:23.459945",
       "is_updated": false
     },
     {
@@ -7142,7 +7142,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "37ee152fbe2a7b55",
-      "last_updated": "2025-11-28T23:29:57.255689",
+      "last_updated": "2025-12-21T18:59:23.473509",
       "is_updated": false
     },
     {
@@ -7159,7 +7159,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "ecc96590b291c9da",
-      "last_updated": "2025-11-28T23:29:57.268056",
+      "last_updated": "2025-12-21T18:59:23.486625",
       "is_updated": false
     },
     {
@@ -7176,7 +7176,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "034543eea7062918",
-      "last_updated": "2025-11-28T23:29:57.281919",
+      "last_updated": "2025-12-21T18:59:23.499642",
       "is_updated": false
     },
     {
@@ -7193,7 +7193,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "72e3034775b249ac",
-      "last_updated": "2025-11-28T23:29:57.294987",
+      "last_updated": "2025-12-21T18:59:23.513109",
       "is_updated": false
     },
     {
@@ -7210,7 +7210,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "0109dd49f9709a97",
-      "last_updated": "2025-11-28T23:29:57.307503",
+      "last_updated": "2025-12-21T18:59:23.524810",
       "is_updated": false
     },
     {
@@ -7227,7 +7227,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "7a20f365b63177f1",
-      "last_updated": "2025-11-28T23:29:57.319391",
+      "last_updated": "2025-12-21T18:59:23.539135",
       "is_updated": false
     },
     {
@@ -7244,7 +7244,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "e204f814e3e49f49",
-      "last_updated": "2025-11-28T23:29:57.332006",
+      "last_updated": "2025-12-21T18:59:23.552543",
       "is_updated": false
     },
     {
@@ -7261,7 +7261,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "003d991156108b5d",
-      "last_updated": "2025-11-28T23:29:57.345453",
+      "last_updated": "2025-12-21T18:59:23.565212",
       "is_updated": false
     },
     {
@@ -7278,7 +7278,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "61984cedca09f5ba",
-      "last_updated": "2025-11-28T23:29:57.359385",
+      "last_updated": "2025-12-21T18:59:23.578379",
       "is_updated": false
     },
     {
@@ -7295,7 +7295,7 @@
       "depth": 3,
       "content_length": 178182,
       "content_hash": "76357d5c1e2a1d39",
-      "last_updated": "2025-11-28T23:29:57.370655",
+      "last_updated": "2025-12-21T18:59:23.592998",
       "is_updated": false
     },
     {
@@ -7312,7 +7312,7 @@
       "depth": 3,
       "content_length": 177925,
       "content_hash": "4479503075045dbc",
-      "last_updated": "2025-11-28T23:29:57.384100",
+      "last_updated": "2025-12-21T18:59:23.604533",
       "is_updated": false
     },
     {
@@ -7329,7 +7329,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "84d7cbd6d01c7400",
-      "last_updated": "2025-11-28T23:29:57.395130",
+      "last_updated": "2025-12-21T18:59:23.619522",
       "is_updated": false
     },
     {
@@ -7346,7 +7346,7 @@
       "depth": 3,
       "content_length": 177862,
       "content_hash": "e4d9e1724ef7968e",
-      "last_updated": "2025-11-28T23:29:57.408327",
+      "last_updated": "2025-12-21T18:59:23.634140",
       "is_updated": false
     },
     {
@@ -7363,7 +7363,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "fe5748f4ed0472f5",
-      "last_updated": "2025-11-28T23:29:57.420674",
+      "last_updated": "2025-12-21T18:59:23.645811",
       "is_updated": false
     },
     {
@@ -7380,7 +7380,7 @@
       "depth": 3,
       "content_length": 178309,
       "content_hash": "177909bb42eb5a37",
-      "last_updated": "2025-11-28T23:29:57.433712",
+      "last_updated": "2025-12-21T18:59:23.658343",
       "is_updated": false
     },
     {
@@ -7397,7 +7397,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "9418ccd6b57152d7",
-      "last_updated": "2025-11-28T23:29:57.446348",
+      "last_updated": "2025-12-21T18:59:23.672200",
       "is_updated": false
     },
     {
@@ -7414,7 +7414,7 @@
       "depth": 3,
       "content_length": 177916,
       "content_hash": "157a02730cd9cfa2",
-      "last_updated": "2025-11-28T23:29:57.469972",
+      "last_updated": "2025-12-21T18:59:23.701415",
       "is_updated": false
     },
     {
@@ -7431,7 +7431,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "004b63b65e90e49a",
-      "last_updated": "2025-11-28T23:29:57.483035",
+      "last_updated": "2025-12-21T18:59:23.713819",
       "is_updated": false
     },
     {
@@ -7448,7 +7448,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "ab3f2c84ec15e503",
-      "last_updated": "2025-11-28T23:29:57.496175",
+      "last_updated": "2025-12-21T18:59:23.726505",
       "is_updated": false
     },
     {
@@ -7465,7 +7465,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "323cd4f1b103f2bc",
-      "last_updated": "2025-11-28T23:29:57.508488",
+      "last_updated": "2025-12-21T18:59:23.739808",
       "is_updated": false
     },
     {
@@ -7482,7 +7482,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "71332cbd40f7ea11",
-      "last_updated": "2025-11-28T23:29:57.522466",
+      "last_updated": "2025-12-21T18:59:23.754698",
       "is_updated": false
     },
     {
@@ -7499,7 +7499,7 @@
       "depth": 3,
       "content_length": 177862,
       "content_hash": "43e361150f88198c",
-      "last_updated": "2025-11-28T23:29:57.547252",
+      "last_updated": "2025-12-21T18:59:23.766813",
       "is_updated": false
     },
     {
@@ -7516,7 +7516,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "de4b8620b2f0495a",
-      "last_updated": "2025-11-28T23:29:57.561374",
+      "last_updated": "2025-12-21T18:59:23.784104",
       "is_updated": false
     },
     {
@@ -7533,7 +7533,7 @@
       "depth": 3,
       "content_length": 178066,
       "content_hash": "7b5ee0743d4ad363",
-      "last_updated": "2025-11-28T23:29:57.573684",
+      "last_updated": "2025-12-21T18:59:23.800576",
       "is_updated": false
     },
     {
@@ -7550,24 +7550,7 @@
       "depth": 3,
       "content_length": 178170,
       "content_hash": "731e7c03a815a175",
-      "last_updated": "2025-11-28T23:29:57.586806",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Registration_Certificate_of_small_food_workshop",
-      "file_path": "data/raw/docs/1b42abd9a0e57307.html.json",
-      "filename": "1b42abd9a0e57307.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Registration_Certificate_of_small_food_workshop.html",
-      "title": "《食品小作坊登记证》",
-      "breadcrumbs": [
-        "资质执照示例说明",
-        "其他资质执照示例",
-        "《食品小作坊登记证》"
-      ],
-      "depth": 3,
-      "content_length": 177880,
-      "content_hash": "1b42abd9a0e57307",
-      "last_updated": "2025-11-28T23:29:57.614806",
+      "last_updated": "2025-12-21T18:59:23.813872",
       "is_updated": false
     },
     {
@@ -7584,7 +7567,24 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "8c15c3ff892d1c8a",
-      "last_updated": "2025-11-28T23:29:57.627523",
+      "last_updated": "2025-12-21T18:59:23.826122",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Registration_Certificate_of_small_food_workshop",
+      "file_path": "data/raw/docs/1b42abd9a0e57307.html.json",
+      "filename": "1b42abd9a0e57307.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Registration_Certificate_of_small_food_workshop.html",
+      "title": "《食品小作坊登记证》",
+      "breadcrumbs": [
+        "资质执照示例说明",
+        "其他资质执照示例",
+        "《食品小作坊登记证》"
+      ],
+      "depth": 3,
+      "content_length": 177880,
+      "content_hash": "1b42abd9a0e57307",
+      "last_updated": "2025-12-21T18:59:23.838417",
       "is_updated": false
     },
     {
@@ -7601,7 +7601,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "f73f4e0c1a6dee91",
-      "last_updated": "2025-11-28T23:29:57.640444",
+      "last_updated": "2025-12-21T18:59:23.854683",
       "is_updated": false
     },
     {
@@ -7618,7 +7618,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "c13f2361f3b38532",
-      "last_updated": "2025-11-28T23:29:57.654624",
+      "last_updated": "2025-12-21T18:59:23.866617",
       "is_updated": false
     },
     {
@@ -7635,7 +7635,7 @@
       "depth": 3,
       "content_length": 177844,
       "content_hash": "a851e1a92f8ddbb7",
-      "last_updated": "2025-11-28T23:29:57.668313",
+      "last_updated": "2025-12-21T18:59:23.880442",
       "is_updated": false
     },
     {
@@ -7652,7 +7652,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "903e9bb51e9ef3ca",
-      "last_updated": "2025-11-28T23:29:57.680792",
+      "last_updated": "2025-12-21T18:59:23.892250",
       "is_updated": false
     },
     {
@@ -7669,7 +7669,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "8a933bb0ec300ff9",
-      "last_updated": "2025-11-28T23:29:57.695000",
+      "last_updated": "2025-12-21T18:59:23.907396",
       "is_updated": false
     },
     {
@@ -7686,7 +7686,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "f8026eb1eb63196b",
-      "last_updated": "2025-11-28T23:29:57.706581",
+      "last_updated": "2025-12-21T18:59:23.922061",
       "is_updated": false
     },
     {
@@ -7703,7 +7703,7 @@
       "depth": 3,
       "content_length": 177853,
       "content_hash": "d4bdf2587fa35b67",
-      "last_updated": "2025-11-28T23:29:57.718684",
+      "last_updated": "2025-12-21T18:59:23.934615",
       "is_updated": false
     },
     {
@@ -7720,7 +7720,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "f662b5243ff05112",
-      "last_updated": "2025-11-28T23:29:57.732180",
+      "last_updated": "2025-12-21T18:59:23.948178",
       "is_updated": false
     },
     {
@@ -7737,7 +7737,7 @@
       "depth": 3,
       "content_length": 178422,
       "content_hash": "0f3c0f2dd4076d2a",
-      "last_updated": "2025-11-28T23:29:57.745491",
+      "last_updated": "2025-12-21T18:59:23.960844",
       "is_updated": false
     },
     {
@@ -7754,7 +7754,7 @@
       "depth": 3,
       "content_length": 178019,
       "content_hash": "d29dda533409601a",
-      "last_updated": "2025-11-28T23:29:57.757398",
+      "last_updated": "2025-12-21T18:59:23.975829",
       "is_updated": false
     },
     {
@@ -7771,7 +7771,7 @@
       "depth": 3,
       "content_length": 177880,
       "content_hash": "ed1a952e934f2e9a",
-      "last_updated": "2025-11-28T23:29:57.770865",
+      "last_updated": "2025-12-21T18:59:23.993617",
       "is_updated": false
     },
     {
@@ -7788,24 +7788,7 @@
       "depth": 3,
       "content_length": 177916,
       "content_hash": "0a46ff5e87c6e5b4",
-      "last_updated": "2025-11-28T23:29:57.782756",
-      "is_updated": false
-    },
-    {
-      "id": "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Health_permit_for_public_places",
-      "file_path": "data/raw/docs/104abfa7c31fe281.html.json",
-      "filename": "104abfa7c31fe281.html.json",
-      "url": "https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Health_permit_for_public_places.html",
-      "title": "《公共场所卫生许可证》",
-      "breadcrumbs": [
-        "资质执照示例说明",
-        "其他资质执照示例",
-        "《公共场所卫生许可证》"
-      ],
-      "depth": 3,
-      "content_length": 177889,
-      "content_hash": "104abfa7c31fe281",
-      "last_updated": "2025-11-28T23:29:57.799624",
+      "last_updated": "2025-12-21T18:59:24.010786",
       "is_updated": false
     },
     {
@@ -7822,7 +7805,24 @@
       "depth": 3,
       "content_length": 177925,
       "content_hash": "69b0f09c6d2b98de",
-      "last_updated": "2025-11-28T23:29:57.811685",
+      "last_updated": "2025-12-21T18:59:24.020717",
+      "is_updated": false
+    },
+    {
+      "id": "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Health_permit_for_public_places",
+      "file_path": "data/raw/docs/104abfa7c31fe281.html.json",
+      "filename": "104abfa7c31fe281.html.json",
+      "url": "https://developers.weixin.qq.com/doc/store/shop/Example_description_of_Qualification_license/Examples_of_other_qualification_licenses/Health_permit_for_public_places.html",
+      "title": "《公共场所卫生许可证》",
+      "breadcrumbs": [
+        "资质执照示例说明",
+        "其他资质执照示例",
+        "《公共场所卫生许可证》"
+      ],
+      "depth": 3,
+      "content_length": 177889,
+      "content_hash": "104abfa7c31fe281",
+      "last_updated": "2025-12-21T18:59:24.033260",
       "is_updated": false
     },
     {
@@ -7839,7 +7839,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "47c959c036932b18",
-      "last_updated": "2025-11-28T23:29:57.824997",
+      "last_updated": "2025-12-21T18:59:24.065670",
       "is_updated": false
     },
     {
@@ -7856,7 +7856,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "70ffd4d500b35034",
-      "last_updated": "2025-11-28T23:29:57.837584",
+      "last_updated": "2025-12-21T18:59:24.077923",
       "is_updated": false
     },
     {
@@ -7873,7 +7873,7 @@
       "depth": 3,
       "content_length": 177907,
       "content_hash": "fe07788bfcb825a0",
-      "last_updated": "2025-11-28T23:29:57.850327",
+      "last_updated": "2025-12-21T18:59:24.091563",
       "is_updated": false
     },
     {
@@ -7890,7 +7890,7 @@
       "depth": 3,
       "content_length": 177853,
       "content_hash": "8d8e1e67c886958c",
-      "last_updated": "2025-11-28T23:29:57.863517",
+      "last_updated": "2025-12-21T18:59:24.104584",
       "is_updated": false
     },
     {
@@ -7907,7 +7907,7 @@
       "depth": 3,
       "content_length": 177889,
       "content_hash": "1309ab8fba860fb1",
-      "last_updated": "2025-11-28T23:29:57.877593",
+      "last_updated": "2025-12-21T18:59:24.116860",
       "is_updated": false
     },
     {
@@ -7924,7 +7924,7 @@
       "depth": 3,
       "content_length": 177871,
       "content_hash": "88f23df31f9b8250",
-      "last_updated": "2025-11-28T23:29:57.890030",
+      "last_updated": "2025-12-21T18:59:24.131496",
       "is_updated": false
     },
     {
@@ -7941,7 +7941,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "2f5deecff178bd18",
-      "last_updated": "2025-11-28T23:29:57.903047",
+      "last_updated": "2025-12-21T18:59:24.143003",
       "is_updated": false
     },
     {
@@ -7958,7 +7958,7 @@
       "depth": 3,
       "content_length": 177951,
       "content_hash": "a72d387a8347a43f",
-      "last_updated": "2025-11-28T23:29:57.915543",
+      "last_updated": "2025-12-21T18:59:24.154772",
       "is_updated": false
     },
     {
@@ -7975,7 +7975,7 @@
       "depth": 3,
       "content_length": 177934,
       "content_hash": "8155317d93a033e4",
-      "last_updated": "2025-11-28T23:29:57.929165",
+      "last_updated": "2025-12-21T18:59:24.167821",
       "is_updated": false
     },
     {
@@ -7992,7 +7992,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "0fb5ca1d0150336c",
-      "last_updated": "2025-11-28T23:29:57.942854",
+      "last_updated": "2025-12-21T18:59:24.179403",
       "is_updated": false
     },
     {
@@ -8009,7 +8009,7 @@
       "depth": 3,
       "content_length": 178038,
       "content_hash": "746d280149b543af",
-      "last_updated": "2025-11-28T23:29:57.955794",
+      "last_updated": "2025-12-21T18:59:24.193493",
       "is_updated": false
     },
     {
@@ -8026,7 +8026,7 @@
       "depth": 3,
       "content_length": 177898,
       "content_hash": "8bdba6401d97949f",
-      "last_updated": "2025-11-28T23:29:57.969363",
+      "last_updated": "2025-12-21T18:59:24.208169",
       "is_updated": false
     },
     {
@@ -8043,7 +8043,7 @@
       "depth": 3,
       "content_length": 177906,
       "content_hash": "b6290d11b38c13f0",
-      "last_updated": "2025-11-28T23:29:57.982811",
+      "last_updated": "2025-12-21T18:59:24.220250",
       "is_updated": false
     },
     {
@@ -8060,7 +8060,7 @@
       "depth": 3,
       "content_length": 168142,
       "content_hash": "a0e0f73a40538997",
-      "last_updated": "2025-11-28T23:29:57.994844",
+      "last_updated": "2025-12-21T18:59:24.232998",
       "is_updated": false
     },
     {
@@ -8077,7 +8077,7 @@
       "depth": 3,
       "content_length": 177926,
       "content_hash": "2039e969544e22b3",
-      "last_updated": "2025-11-28T23:29:58.007021",
+      "last_updated": "2025-12-21T18:59:24.244936",
       "is_updated": false
     },
     {
@@ -8094,7 +8094,7 @@
       "depth": 3,
       "content_length": 178009,
       "content_hash": "debc6906db595d5b",
-      "last_updated": "2025-11-28T23:29:58.019728",
+      "last_updated": "2025-12-21T18:59:24.257337",
       "is_updated": false
     },
     {
@@ -8109,11 +8109,24 @@
       "depth": 1,
       "content_length": 259373,
       "content_hash": "a359b9dc146d1c75",
-      "last_updated": "2025-11-28T23:29:58.031923",
+      "last_updated": "2025-12-21T18:59:24.270016",
       "is_updated": false
     }
   ],
   "categories": {
+    "开发须知": {
+      "name": "开发须知",
+      "count": 7,
+      "docs": [
+        "_doc_store_shop_dev_before_message_push",
+        "_doc_store_shop_dev_before_bindOpen",
+        "_doc_store_shop_dev_before_third_party_platforms",
+        "_doc_store_shop_dev_before_UnionID",
+        "_doc_store_shop_dev_before_downloadResource",
+        "_doc_store_shop_dev_before_ipbaimingdan",
+        "_doc_store_shop_dev_before_commErrCode"
+      ]
+    },
     "微信小店介绍": {
       "name": "微信小店介绍",
       "count": 1,
@@ -8121,17 +8134,11 @@
         "_doc_store_shop_"
       ]
     },
-    "开发须知": {
-      "name": "开发须知",
-      "count": 7,
+    "开发指南>类目管理": {
+      "name": "开发指南>类目管理",
+      "count": 1,
       "docs": [
-        "_doc_store_shop_dev_before_third_party_platforms",
-        "_doc_store_shop_dev_before_UnionID",
-        "_doc_store_shop_dev_before_bindOpen",
-        "_doc_store_shop_dev_before_message_push",
-        "_doc_store_shop_dev_before_ipbaimingdan",
-        "_doc_store_shop_dev_before_commErrCode",
-        "_doc_store_shop_dev_before_downloadResource"
+        "_doc_store_shop_product_category_old_and_new_categories"
       ]
     },
     "开发指南>商品管理": {
@@ -8139,13 +8146,6 @@
       "count": 1,
       "docs": [
         "_doc_store_shop_product_products_product_status"
-      ]
-    },
-    "开发指南>类目管理": {
-      "name": "开发指南>类目管理",
-      "count": 1,
-      "docs": [
-        "_doc_store_shop_product_category_old_and_new_categories"
       ]
     },
     "开发指南>订单管理": {
@@ -8238,8 +8238,8 @@
       "name": "连接小店>小程序连接小店>小程序组件&API",
       "count": 4,
       "docs": [
-        "_miniprogram_dev_component_store_product",
         "_miniprogram_dev_component_store_home",
+        "_miniprogram_dev_component_store_product",
         "_miniprogram_dev_component_store_gift",
         "_miniprogram_dev_component_store_coupon"
       ]
@@ -8290,8 +8290,8 @@
         "_doc_store_shop_API_apimgnt_api_getaccesstoken",
         "_doc_store_shop_API_apimgnt_api_getstableaccesstoken",
         "_doc_store_shop_API_apimgnt_api_getapiquota",
-        "_doc_store_shop_API_apimgnt_api_clearquota",
         "_doc_store_shop_API_apimgnt_api_clearapiquota",
+        "_doc_store_shop_API_apimgnt_api_clearquota",
         "_doc_store_shop_API_apimgnt_api_clearquotabyappsecret",
         "_doc_store_shop_API_apimgnt_api_callbackcheck",
         "_doc_store_shop_API_apimgnt_api_getapidomainip",
@@ -8481,8 +8481,8 @@
       "name": "API 接口>资金结算>资金账户",
       "count": 9,
       "docs": [
-        "_doc_store_shop_API_funds_funds_api_getbankacct",
         "_doc_store_shop_API_funds_funds_api_getbalance",
+        "_doc_store_shop_API_funds_funds_api_getbankacct",
         "_doc_store_shop_API_funds_funds_api_getfundsflowdetail",
         "_doc_store_shop_API_funds_funds_api_getfundsflowlist",
         "_doc_store_shop_API_funds_funds_api_getwithdrawdetail",
@@ -8611,8 +8611,8 @@
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_getdeliverylist",
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_precreateorder",
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_createorder",
-        "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_addsuborder",
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_cancelorder",
+        "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_addsuborder",
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_getorder",
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_get_print_content",
         "_doc_store_shop_API_channels_shop_delivery_ewaybill_api_ewaybill_printorder",
@@ -8649,8 +8649,8 @@
         "_doc_store_shop_API_warehouse_api_delcoverlocations",
         "_doc_store_shop_API_warehouse_api_getaddressprioritysort",
         "_doc_store_shop_API_warehouse_api_setaddressprioritysort",
-        "_doc_store_shop_API_warehouse_api_updatewarehousestock",
         "_doc_store_shop_API_warehouse_api_getwarehousestock",
+        "_doc_store_shop_API_warehouse_api_updatewarehousestock",
         "_doc_store_shop_API_warehouse_api_getaddresscode"
       ]
     },
@@ -9016,8 +9016,8 @@
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Registration_of_small_food_production_and_processing_workshops",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Statement_on_the_relationship",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Operation_qualification_statemen",
-        "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Registration_Certificate_of_small_food_workshop",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Food_Circulation_Permit",
+        "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Registration_Certificate_of_small_food_workshop",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Commercial_housing_pre_sale_permit",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Commercial_housing_sales_license",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Breeding_prove",
@@ -9030,8 +9030,8 @@
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Product_Operation_Specification",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Internet",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Computer_software_works",
-        "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Health_permit_for_public_places",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_High_risk_sports_operation_license",
+        "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Health_permit_for_public_places",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Entertainment_Business_License",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_egistration_certificate_of_private_non_enterprise_unit",
         "_doc_store_shop_Example_description_of_Qualification_license_Examples_of_other_qualification_licenses_Travel_agency_branch_record_registration_certificate",
