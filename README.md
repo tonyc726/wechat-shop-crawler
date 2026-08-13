@@ -1,7 +1,7 @@
 # WeChat Shop Docs Crawler
 
 [![Python](https://img.shields.io/badge/python-3.12+-blue.svg)](https://python.org/downloads/)
-[![Playwright](https://img.shields.io/badge/playwright-1.56-green.svg)](https://playwright.dev/)
+[![Playwright](https://img.shields.io/badge/playwright-1.62-green.svg)](https://playwright.dev/)
 [![License](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
 
 > Production-grade crawler that converts WeChat developer documentation into RAG-optimized knowledge bases with 100% coverage.
