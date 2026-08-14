@@ -8,14 +8,16 @@
 
 API 接口 / 商品管理 / 获取商品列表
 
-- [微信小店](/doc/store/shop/)
-- [联盟带货机构](/doc/store/leagueheadsupplier/)
-- [带货助手](/doc/store/talent/)
-- [供货商](/doc/store/supplier/)
+
+
+* [微信小店](/doc/store/shop/)
+* [联盟带货机构](/doc/store/leagueheadsupplier/)
+* [带货助手](/doc/store/talent/)
+* [供货商](/doc/store/supplier/)
 
 [中文](javascript:;)
 
-- ![](https://res.wx.qq.com/t/components/icons/base/translate_regular.svg)
+* ![](https://res.wx.qq.com/t/components/icons/base/translate_regular.svg)
 
 中文
 
@@ -47,42 +49,42 @@ POST https://api.weixin.qq.com/channels/ec/product/list/get?access\_token=ACCESS
 
 ### [#](#云调用) 云调用
 
-- 调用方法：channels.ec.product.list.get
-- 出入参和 HTTPS 调用相同，调用方式可查看 [云调用](https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html) 说明文档
+* 调用方法：channels.ec.product.list.get
+* 出入参和 HTTPS 调用相同，调用方式可查看 [云调用](https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html) 说明文档
 
 ### [#](#第三方调用) 第三方调用
 
-- 本接口支持第三方平台代微信小店商家调用。[第三方服务商调用模式介绍](../../../dev_before/third_party_platforms)
-- 该接口所属的权限集 id 为：129
-- 服务商获得其中之一权限集授权后，可通过使用 [authorizer_access_token](https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html) 代微信小店商家进行调用，具体可查看 [第三方调用](https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html) 说明文档。
+* 本接口支持第三方平台代微信小店商家调用。[第三方服务商调用模式介绍](../../../dev_before/third_party_platforms)
+* 该接口所属的权限集 id 为：129
+* 服务商获得其中之一权限集授权后，可通过使用 [authorizer\_access\_token](https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html) 代微信小店商家进行调用，具体可查看 [第三方调用](https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html) 说明文档。
 
 ## [#](#_2-请求参数) 2. 请求参数
 
 ### [#](#查询参数-Query-String-parameters) 查询参数 `Query String parameters`
 
-| 参数名       | 类型   | 必填 | 示例         | 说明                                                                                      |
-| ------------ | ------ | ---- | ------------ | ----------------------------------------------------------------------------------------- |
-| access_token | string | 是   | ACCESS_TOKEN | 接口调用凭证，可使用access_token（微信小店商家）、authorizer_access_token（服务商代调用） |
+| 参数名 | 类型 | 必填 | 示例 | 说明 |
+| --- | --- | --- | --- | --- |
+| access\_token | string | 是 | ACCESS\_TOKEN | 接口调用凭证，可使用access\_token（微信小店商家）、authorizer\_access\_token（服务商代调用） |
 
 ### [#](#请求体-Request-Payload) 请求体 `Request Payload`
 
-| 参数名    | 类型   | 必填 | 说明                                                                                           | 枚举   |
-| --------- | ------ | ---- | ---------------------------------------------------------------------------------------------- | ------ |
-| status    | number | 否   | 商品状态，不填默认拉全部商品（不包含从未上架的草稿和回收站商品）                               | 枚举值 |
-| page_size | number | 是   | 每页数量（默认10，不超过30）                                                                   | -      |
-| next_key  | string | 否   | 由上次请求返回，记录翻页的上下文。传入时会从上次返回的结果往后翻一页，不传默认获取第一页数据。 | -      |
+| 参数名 | 类型 | 必填 | 说明 | 枚举 |
+| --- | --- | --- | --- | --- |
+| status | number | 否 | 商品状态，不填默认拉全部商品（不包含从未上架的草稿和回收站商品） | 枚举值 |
+| page\_size | number | 是 | 每页数量（默认10，不超过30） | - |
+| next\_key | string | 否 | 由上次请求返回，记录翻页的上下文。传入时会从上次返回的结果往后翻一页，不传默认获取第一页数据。 | - |
 
 ## [#](#_3-返回参数) 3. 返回参数
 
 ### [#](#返回体-Response-Payload) 返回体 `Response Payload`
 
-| 参数名      | 类型   | 说明                             |
-| ----------- | ------ | -------------------------------- |
-| errcode     | number | 错误码                           |
-| errmsg      | string | 错误信息                         |
-| product_ids | array  | 商品id列表                       |
-| next_key    | string | 本次翻页的上下文，用于请求下一页 |
-| total_num   | number | 商品总数                         |
+| 参数名 | 类型 | 说明 |
+| --- | --- | --- |
+| errcode | number | 错误码 |
+| errmsg | string | 错误信息 |
+| product\_ids | array | 商品id列表 |
+| next\_key | string | 本次翻页的上下文，用于请求下一页 |
+| total\_num | number | 商品总数 |
 
 ## [#](#_4-枚举信息) 4. 枚举信息
 
@@ -90,17 +92,17 @@ POST https://api.weixin.qq.com/channels/ec/product/list/get?access\_token=ACCESS
 
 商品状态，不填默认拉全部商品（不包含从未上架的草稿和回收站商品）
 
-| 枚举值 | 描述                             |
-| ------ | -------------------------------- |
-| 0      | 初始值                           |
-| 5      | 上架                             |
-| 6      | 回收站                           |
-| 9      | 彻底删除，商品无法再进行任何操作 |
-| 11     | 自主下架                         |
-| 13     | 违规下架/风控系统下架            |
-| 14     | 保证金不足下架                   |
-| 15     | 品牌过期下架                     |
-| 20     | 商品被封禁                       |
+| 枚举值 | 描述 |
+| --- | --- |
+| 0 | 初始值 |
+| 5 | 上架 |
+| 6 | 回收站 |
+| 9 | 彻底删除，商品无法再进行任何操作 |
+| 11 | 自主下架 |
+| 13 | 违规下架/风控系统下架 |
+| 14 | 保证金不足下架 |
+| 15 | 品牌过期下架 |
+| 20 | 商品被封禁 |
 
 ## [#](#_5-注意事项) 5. 注意事项
 
@@ -145,11 +147,11 @@ POST https://api.weixin.qq.com/channels/ec/product/list/get?access\_token=ACCESS
 
 以下是本接口的错误码列表，其他错误码可参考 [通用错误码](../../../dev_before/commErrCode)；调用接口遇到报错，可使用官方提供的 [API 诊断工具](https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode) 辅助定位和分析问题。
 
-| 错误码   | 错误描述                                |
-| -------- | --------------------------------------- |
+| 错误码 | 错误描述 |
+| --- | --- |
 | 10020050 | 无权限调用该api，请开发者获取权限后再试 |
-| 10020051 | 参数有误，请开发者按照文档传参          |
-| 10020177 | 店铺没有权限调用该接口                  |
+| 10020051 | 参数有误，请开发者按照文档传参 |
+| 10020177 | 店铺没有权限调用该接口 |
 
 ## [#](#_8-适用范围) 8. 适用范围
 
@@ -163,29 +165,32 @@ POST https://api.weixin.qq.com/channels/ec/product/list/get?access\_token=ACCESS
 
 The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. [Tap to report.](javascript:;)
 
-- 1. 调用方式
-  - HTTPS 调用
-  - 云调用
-  - 第三方调用
+* 1. 调用方式
 
-- 2. 请求参数
-  - 查询参数
-  - 请求体
+  + HTTPS 调用
+  + 云调用
+  + 第三方调用
 
-- 3. 返回参数
-  - 返回体
+* 2. 请求参数
 
-- 4. 枚举信息
+  + 查询参数
+  + 请求体
 
-- 5. 注意事项
+* 3. 返回参数
 
-- 6. 代码示例
+  + 返回体
 
-- 7. 错误码
+* 4. 枚举信息
 
-- 8. 适用范围
+* 5. 注意事项
 
-- 复制
-- 问题反馈
+* 6. 代码示例
+
+* 7. 错误码
+
+* 8. 适用范围
+
+* 复制
+* 问题反馈
 
 [反馈](javascript:;)

@@ -8,14 +8,16 @@
 
 API 接口 / 资金结算 / 银行卡 / 查询大陆银行省份列表
 
-- [微信小店](/doc/store/shop/)
-- [联盟带货机构](/doc/store/leagueheadsupplier/)
-- [带货助手](/doc/store/talent/)
-- [供货商](/doc/store/supplier/)
+
+
+* [微信小店](/doc/store/shop/)
+* [联盟带货机构](/doc/store/leagueheadsupplier/)
+* [带货助手](/doc/store/talent/)
+* [供货商](/doc/store/supplier/)
 
 [中文](javascript:;)
 
-- ![](https://res.wx.qq.com/t/components/icons/base/translate_regular.svg)
+* ![](https://res.wx.qq.com/t/components/icons/base/translate_regular.svg)
 
 中文
 
@@ -47,21 +49,21 @@ POST https://api.weixin.qq.com/shop/funds/getprovince?access\_token=ACCESS\_TOKE
 
 ### [#](#云调用) 云调用
 
-- 本接口不支持云调用
+* 本接口不支持云调用
 
 ### [#](#第三方调用) 第三方调用
 
-- 本接口支持第三方平台代微信小店商家调用。[第三方服务商调用模式介绍](../../../dev_before/third_party_platforms)
-- 该接口所属的权限集 id 为：85、138
-- 服务商获得其中之一权限集授权后，可通过使用 [authorizer_access_token](https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html) 代微信小店商家进行调用，具体可查看 [第三方调用](https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html) 说明文档。
+* 本接口支持第三方平台代微信小店商家调用。[第三方服务商调用模式介绍](../../../dev_before/third_party_platforms)
+* 该接口所属的权限集 id 为：85、138
+* 服务商获得其中之一权限集授权后，可通过使用 [authorizer\_access\_token](https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html) 代微信小店商家进行调用，具体可查看 [第三方调用](https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html) 说明文档。
 
 ## [#](#_2-请求参数) 2. 请求参数
 
 ### [#](#查询参数-Query-String-parameters) 查询参数 `Query String parameters`
 
-| 参数名       | 类型   | 必填 | 示例         | 说明                                                                                      |
-| ------------ | ------ | ---- | ------------ | ----------------------------------------------------------------------------------------- |
-| access_token | string | 是   | ACCESS_TOKEN | 接口调用凭证，可使用access_token（微信小店商家）、authorizer_access_token（服务商代调用） |
+| 参数名 | 类型 | 必填 | 示例 | 说明 |
+| --- | --- | --- | --- | --- |
+| access\_token | string | 是 | ACCESS\_TOKEN | 接口调用凭证，可使用access\_token（微信小店商家）、authorizer\_access\_token（服务商代调用） |
 
 ### [#](#请求体-Request-Payload) 请求体 `Request Payload`
 
@@ -71,21 +73,21 @@ POST https://api.weixin.qq.com/shop/funds/getprovince?access\_token=ACCESS\_TOKE
 
 ### [#](#返回体-Response-Payload) 返回体 `Response Payload`
 
-| 参数名      | 类型     | 说明     |
-| ----------- | -------- | -------- |
-| data        | objarray | 省份信息 |
-| total_count | number   | 总数     |
-| errmsg      | string   | 错误信息 |
-| errcode     | number   | 错误码   |
+| 参数名 | 类型 | 说明 |
+| --- | --- | --- |
+| data | objarray | 省份信息 |
+| total\_count | number | 总数 |
+| errmsg | string | 错误信息 |
+| errcode | number | 错误码 |
 
 ### [#](#Res-data-Array-Object-Payload) Res.data(Array) `Object Payload`
 
 省份信息
 
-| 参数名        | 类型   | 说明                           |
-| ------------- | ------ | ------------------------------ |
-| province_name | string | 省份简称                       |
-| province_code | number | 省份编码（可用于获取城市列表） |
+| 参数名 | 类型 | 说明 |
+| --- | --- | --- |
+| province\_name | string | 省份简称 |
+| province\_code | number | 省份编码（可用于获取城市列表） |
 
 ## [#](#_4-注意事项) 4. 注意事项
 
@@ -245,36 +247,39 @@ POST https://api.weixin.qq.com/shop/funds/getprovince?access\_token=ACCESS\_TOKE
 本接口在不同账号类型下的可调用情况：
 
 | 小程序 | 微信小店 |
-| ------ | -------- |
-| ✔      | ✔        |
+| --- | --- |
+| ✔ | ✔ |
 
-- ✔：该账号可调用此接口
-- 其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；
+* ✔：该账号可调用此接口
+* 其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；
 
 The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. [Tap to report.](javascript:;)
 
-- 1. 调用方式
-  - HTTPS 调用
-  - 云调用
-  - 第三方调用
+* 1. 调用方式
 
-- 2. 请求参数
-  - 查询参数
-  - 请求体
+  + HTTPS 调用
+  + 云调用
+  + 第三方调用
 
-- 3. 返回参数
-  - 返回体
-  - data(Array)
+* 2. 请求参数
 
-- 4. 注意事项
+  + 查询参数
+  + 请求体
 
-- 5. 代码示例
+* 3. 返回参数
 
-- 6. 错误码
+  + 返回体
+  + data(Array)
 
-- 7. 适用范围
+* 4. 注意事项
 
-- 复制
-- 问题反馈
+* 5. 代码示例
+
+* 6. 错误码
+
+* 7. 适用范围
+
+* 复制
+* 问题反馈
 
 [反馈](javascript:;)

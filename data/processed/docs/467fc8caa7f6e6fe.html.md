@@ -8,14 +8,16 @@
 
 API 接口 / 优选联盟 / 商品操作 / 批量新增联盟商品
 
-- [微信小店](/doc/store/shop/)
-- [联盟带货机构](/doc/store/leagueheadsupplier/)
-- [带货助手](/doc/store/talent/)
-- [供货商](/doc/store/supplier/)
+
+
+* [微信小店](/doc/store/shop/)
+* [联盟带货机构](/doc/store/leagueheadsupplier/)
+* [带货助手](/doc/store/talent/)
+* [供货商](/doc/store/supplier/)
 
 [中文](javascript:;)
 
-- ![](https://res.wx.qq.com/t/components/icons/base/translate_regular.svg)
+* ![](https://res.wx.qq.com/t/components/icons/base/translate_regular.svg)
 
 中文
 
@@ -47,66 +49,66 @@ POST https://api.weixin.qq.com/channels/ec/league/item/batchadd?access\_token=AC
 
 ### [#](#云调用) 云调用
 
-- 调用方法：channels.ec.league.item.batchadd
-- 出入参和 HTTPS 调用相同，调用方式可查看 [云调用](https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html) 说明文档
+* 调用方法：channels.ec.league.item.batchadd
+* 出入参和 HTTPS 调用相同，调用方式可查看 [云调用](https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html) 说明文档
 
 ### [#](#第三方调用) 第三方调用
 
-- 本接口支持第三方平台代微信小店商家调用。[第三方服务商调用模式介绍](../../../dev_before/third_party_platforms)
-- 该接口所属的权限集 id 为：141
-- 服务商获得其中之一权限集授权后，可通过使用 [authorizer_access_token](https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html) 代微信小店商家进行调用，具体可查看 [第三方调用](https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html) 说明文档。
+* 本接口支持第三方平台代微信小店商家调用。[第三方服务商调用模式介绍](../../../dev_before/third_party_platforms)
+* 该接口所属的权限集 id 为：141
+* 服务商获得其中之一权限集授权后，可通过使用 [authorizer\_access\_token](https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html) 代微信小店商家进行调用，具体可查看 [第三方调用](https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html) 说明文档。
 
 ## [#](#_2-请求参数) 2. 请求参数
 
 ### [#](#查询参数-Query-String-parameters) 查询参数 `Query String parameters`
 
-| 参数名       | 类型   | 必填 | 示例         | 说明                                                                                      |
-| ------------ | ------ | ---- | ------------ | ----------------------------------------------------------------------------------------- |
-| access_token | string | 是   | ACCESS_TOKEN | 接口调用凭证，可使用access_token（微信小店商家）、authorizer_access_token（服务商代调用） |
+| 参数名 | 类型 | 必填 | 示例 | 说明 |
+| --- | --- | --- | --- | --- |
+| access\_token | string | 是 | ACCESS\_TOKEN | 接口调用凭证，可使用access\_token（微信小店商家）、authorizer\_access\_token（服务商代调用） |
 
 ### [#](#请求体-Request-Payload) 请求体 `Request Payload`
 
-| 参数名       | 类型     | 必填 | 说明                                                                                                 | 枚举   |
-| ------------ | -------- | ---- | ---------------------------------------------------------------------------------------------------- | ------ |
-| type         | number   | 是   | 获取商品推广类别                                                                                     | 枚举值 |
-| list         | objarray | 是   | 商品列表                                                                                             | -      |
-| finder_ids   | array    | 否   | 推广达人列表，不超过30个，待废除后续以promoter_ids为准（类别为特殊推广商品时和promoter_ids二选一填） | -      |
-| begin_time   | number   | 否   | 推广开始时间戳                                                                                       | -      |
-| end_time     | number   | 否   | 推广结束时间戳                                                                                       | -      |
-| is_forerver  | boolean  | 否   | 是否永久推广                                                                                         | -      |
-| promoter_ids | array    | 否   | 达人带货id列表，不超过30个（类别为特殊推广商品时和finder_ids二选一填）                               | -      |
+| 参数名 | 类型 | 必填 | 说明 | 枚举 |
+| --- | --- | --- | --- | --- |
+| type | number | 是 | 获取商品推广类别 | 枚举值 |
+| list | objarray | 是 | 商品列表 | - |
+| finder\_ids | array | 否 | 推广达人列表，不超过30个，待废除后续以promoter\_ids为准（类别为特殊推广商品时和promoter\_ids二选一填） | - |
+| begin\_time | number | 否 | 推广开始时间戳 | - |
+| end\_time | number | 否 | 推广结束时间戳 | - |
+| is\_forerver | boolean | 否 | 是否永久推广 | - |
+| promoter\_ids | array | 否 | 达人带货id列表，不超过30个（类别为特殊推广商品时和finder\_ids二选一填） | - |
 
 ### [#](#Body-list-Array-Object-Payload) Body.list(Array) `Object Payload`
 
 商品列表
 
-| 参数名     | 类型   | 必填 | 说明                               |
-| ---------- | ------ | ---- | ---------------------------------- |
-| product_id | number | 是   | 商品id，不可重复数量不超过20       |
-| ratio      | number | 否   | 推广佣金[0, 90]%，操作为编辑时必填 |
+| 参数名 | 类型 | 必填 | 说明 |
+| --- | --- | --- | --- |
+| product\_id | number | 是 | 商品id，不可重复数量不超过20 |
+| ratio | number | 否 | 推广佣金[0, 90]%，操作为编辑时必填 |
 
 ## [#](#_3-返回参数) 3. 返回参数
 
 ### [#](#返回体-Response-Payload) 返回体 `Response Payload`
 
-| 参数名           | 类型     | 示例 | 说明     |
-| ---------------- | -------- | ---- | -------- |
-| errcode          | number   | 0    | 错误码   |
-| errmsg           | string   | ok   | 错误信息 |
-| result_info_list | objarray |      | 信息     |
+| 参数名 | 类型 | 示例 | 说明 |
+| --- | --- | --- | --- |
+| errcode | number | 0 | 错误码 |
+| errmsg | string | ok | 错误信息 |
+| result\_info\_list | objarray | | 信息 |
 
-### [#](#Res-result-info-list-Array-Object-Payload) Res.result_info_list(Array) `Object Payload`
+### [#](#Res-result-info-list-Array-Object-Payload) Res.result\_info\_list(Array) `Object Payload`
 
 信息
 
-| 参数名            | 类型   | 说明                   |
-| ----------------- | ------ | ---------------------- |
-| errcode           | number | 单个商品添加错误码     |
-| errmsg            | string | 单个商品错误信息       |
-| info_id           | number | 特殊推广商品计划id     |
-| product_id        | number | 商品id                 |
-| fail_finder_ids   | array  | 推广失败视频号达人列表 |
-| fail_promoter_ids | array  | 推广失败达人列表       |
+| 参数名 | 类型 | 说明 |
+| --- | --- | --- |
+| errcode | number | 单个商品添加错误码 |
+| errmsg | string | 单个商品错误信息 |
+| info\_id | number | 特殊推广商品计划id |
+| product\_id | number | 商品id |
+| fail\_finder\_ids | array | 推广失败视频号达人列表 |
+| fail\_promoter\_ids | array | 推广失败达人列表 |
 
 ## [#](#_4-枚举信息) 4. 枚举信息
 
@@ -114,11 +116,11 @@ POST https://api.weixin.qq.com/channels/ec/league/item/batchadd?access\_token=AC
 
 获取商品推广类别
 
-| 枚举值 | 描述         |
-| ------ | ------------ |
-| 1      | 普通推广商品 |
-| 2      | 定向推广商品 |
-| 3      | 专属推广商品 |
+| 枚举值 | 描述 |
+| --- | --- |
+| 1 | 普通推广商品 |
+| 2 | 定向推广商品 |
+| 3 | 专属推广商品 |
 
 ## [#](#_5-注意事项) 5. 注意事项
 
@@ -176,29 +178,29 @@ POST https://api.weixin.qq.com/channels/ec/league/item/batchadd?access\_token=AC
 
 以下是本接口的错误码列表，其他错误码可参考 [通用错误码](../../../dev_before/commErrCode)；调用接口遇到报错，可使用官方提供的 [API 诊断工具](https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode) 辅助定位和分析问题。
 
-| 错误码   | 错误描述                                                                     |
-| -------- | ---------------------------------------------------------------------------- |
-| 10023001 | 不合法的finder_id                                                            |
-| 10023007 | 请先开通优选联盟                                                             |
-| 10023100 | type类型错误                                                                 |
-| 10023101 | 不允许相同product_id                                                         |
-| 10023102 | 操作数量超过限制                                                             |
-| 10023103 | 不存在该商品                                                                 |
-| 10023104 | 该小店商品未上架                                                             |
-| 10023105 | 普通/定向计划与专属计划互斥                                                  |
-| 10023106 | 普通计划非上架状态，该定向计划无法上架                                       |
-| 10023107 | 该新增计划无合法达人                                                         |
-| 10023108 | 该商品非普通计划商品                                                         |
-| 10023109 | 佣金数值非法                                                                 |
-| 10023110 | 新增达人数量超过计划上限                                                     |
-| 10023111 | 该商品未达到准入标准                                                         |
-| 10023112 | 存在达人和商家不是合作关系操作失败                                           |
-| 10023113 | 计划持续时间非法                                                             |
-| 10023114 | 该商品已被运营处罚无法上架                                                   |
-| 10023115 | 该商品类目禁售无法上架                                                       |
-| 10023117 | 该商品预售中无法上架                                                         |
+| 错误码 | 错误描述 |
+| --- | --- |
+| 10023001 | 不合法的finder\_id |
+| 10023007 | 请先开通优选联盟 |
+| 10023100 | type类型错误 |
+| 10023101 | 不允许相同product\_id |
+| 10023102 | 操作数量超过限制 |
+| 10023103 | 不存在该商品 |
+| 10023104 | 该小店商品未上架 |
+| 10023105 | 普通/定向计划与专属计划互斥 |
+| 10023106 | 普通计划非上架状态，该定向计划无法上架 |
+| 10023107 | 该新增计划无合法达人 |
+| 10023108 | 该商品非普通计划商品 |
+| 10023109 | 佣金数值非法 |
+| 10023110 | 新增达人数量超过计划上限 |
+| 10023111 | 该商品未达到准入标准 |
+| 10023112 | 存在达人和商家不是合作关系操作失败 |
+| 10023113 | 计划持续时间非法 |
+| 10023114 | 该商品已被运营处罚无法上架 |
+| 10023115 | 该商品类目禁售无法上架 |
+| 10023117 | 该商品预售中无法上架 |
 | 10023121 | 由于你在处于店铺新手村，仅当下架商品推广至10个商品以内时，可以修改商品信息。 |
-| 10024003 | 不合法的appid                                                                |
+| 10024003 | 不合法的appid |
 
 ## [#](#_8-适用范围) 8. 适用范围
 
@@ -212,31 +214,34 @@ POST https://api.weixin.qq.com/channels/ec/league/item/batchadd?access\_token=AC
 
 The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. [Tap to report.](javascript:;)
 
-- 1. 调用方式
-  - HTTPS 调用
-  - 云调用
-  - 第三方调用
+* 1. 调用方式
 
-- 2. 请求参数
-  - 查询参数
-  - 请求体
-  - list(Array)
+  + HTTPS 调用
+  + 云调用
+  + 第三方调用
 
-- 3. 返回参数
-  - 返回体
-  - resultinfolist(Array)
+* 2. 请求参数
 
-- 4. 枚举信息
+  + 查询参数
+  + 请求体
+  + list(Array)
 
-- 5. 注意事项
+* 3. 返回参数
 
-- 6. 代码示例
+  + 返回体
+  + resultinfolist(Array)
 
-- 7. 错误码
+* 4. 枚举信息
 
-- 8. 适用范围
+* 5. 注意事项
 
-- 复制
-- 问题反馈
+* 6. 代码示例
+
+* 7. 错误码
+
+* 8. 适用范围
+
+* 复制
+* 问题反馈
 
 [反馈](javascript:;)
