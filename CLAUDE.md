@@ -76,9 +76,9 @@ python test/test_import.py
 
 ### Key Dependencies
 ```yaml
-- playwright==1.56.0     # Browser automation
-- beautifulsoup4==4.14.2 # HTML parsing
-- markdownify==1.2.2     # HTML→Markdown
+- playwright==1.62.0     # Browser automation
+- beautifulsoup4==4.15.0 # HTML parsing
+- markdownify==1.2.3     # HTML→Markdown
 - loguru                  # Logging
 ```
 
